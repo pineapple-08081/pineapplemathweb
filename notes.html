@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>數學重點筆記｜鳳梨老師的數學小教室</title>
+<meta name="description" content="鳳梨老師整理的國小、國中數學重點筆記：重點條列、公式、例題與常見錯誤，可以直接列印成講義。">
+<meta property="og:title" content="數學重點筆記｜鳳梨老師的數學小教室">
+<meta property="og:description" content="國小到國中的數學重點，一鍵列印帶著走。">
+<meta name="theme-color" content="#FFC83D">
+<link rel="canonical" href="https://pineapple-08081.github.io/pineapplemathweb/notes.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="鳳梨老師的數學小教室">
+<meta property="og:url" content="https://pineapple-08081.github.io/pineapplemathweb/notes.html">
+<meta property="og:image" content="https://pineapple-08081.github.io/pineapplemathweb/assets/featured/math-notes.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22><path d=%22M16 11C14 7 11 5 8 4.5C10 8 12 10 14.5 12M16 11c0-4 .5-7 2-9.5c0 3.5-.3 6.5-.8 9.5M16 11.5c2.5-3 5-4.3 8-4.5c-2.5 2.2-4.5 4-6.5 5.5%22 fill=%22%234C9A4A%22/><ellipse cx=%2216%22 cy=%2221%22 rx=%229.5%22 ry=%2210%22 fill=%22%23FFC83D%22 stroke=%22%233A2E1F%22 stroke-width=%221.8%22/><circle cx=%2212.5%22 cy=%2220.5%22 r=%221.4%22 fill=%22%233A2E1F%22/><circle cx=%2219.5%22 cy=%2220.5%22 r=%221.4%22 fill=%22%233A2E1F%22/><path d=%22M13.5 24q2.5 2 5 0%22 stroke=%22%233A2E1F%22 stroke-width=%221.4%22 fill=%22none%22 stroke-linecap=%22round%22/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=LXGW+WenKai+TC:wght@400;700&family=Fredoka:wght@500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Huninn&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css?v=2026.12.03-1">
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body class="notes-page">
+
+<!-- 鳳梨吉祥物（小圖共用） -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <clipPath id="pineBody"><ellipse cx="100" cy="172" rx="66" ry="76"/></clipPath>
+  </defs>
+  <symbol id="pine" viewBox="0 0 200 260">
+    <g fill="#4C9A4A" stroke="#2F6B33" stroke-width="4" stroke-linejoin="round">
+      <path d="M100 100C84 70 66 52 44 46C62 70 76 88 92 106Z"/>
+      <path d="M100 100C112 70 132 54 158 50C140 72 124 90 110 108Z"/>
+      <path d="M100 102C94 66 98 34 112 12C114 44 112 72 108 104Z"/>
+      <path d="M98 104C80 86 58 82 34 86C58 94 78 104 94 114Z"/>
+      <path d="M104 104C124 88 148 86 170 92C146 98 126 106 110 116Z"/>
+    </g>
+    <ellipse cx="100" cy="172" rx="70" ry="80" fill="#FFC83D" stroke="#3A2E1F" stroke-width="5"/>
+    <g clip-path="url(#pineBody)" stroke="#F5A623" stroke-width="3.5" opacity=".8">
+      <path d="M0 120L160 280M30 90L190 250M60 60L220 220M90 30L250 190M-30 150L130 310"/>
+      <path d="M200 120L40 280M170 90L10 250M140 60L-20 220M110 30L-50 190M230 150L70 310"/>
+    </g>
+    <ellipse cx="66" cy="190" rx="11" ry="7" fill="#FF8E6E" opacity=".7"/>
+    <ellipse cx="134" cy="190" rx="11" ry="7" fill="#FF8E6E" opacity=".7"/>
+    <ellipse cx="78" cy="170" rx="7" ry="9" fill="#3A2E1F"/>
+    <ellipse cx="122" cy="170" rx="7" ry="9" fill="#3A2E1F"/>
+    <circle cx="80.5" cy="166" r="2.4" fill="#fff"/>
+    <circle cx="124.5" cy="166" r="2.4" fill="#fff"/>
+    <path d="M86 192Q100 206 114 192" fill="none" stroke="#3A2E1F" stroke-width="5" stroke-linecap="round"/>
+  </symbol>
+</svg>
+
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="logo" href="index.html" aria-label="回到首頁">
+      <svg viewBox="0 0 200 260" aria-hidden="true"><use href="#pine"/></svg>
+      <span id="navBrand">鳳梨老師的數學小教室</span>
+    </a>
+    <nav class="nav-right" aria-label="主選單">
+      <div class="menu" id="menu">
+        <a href="index.html#about">關於我</a>
+        <a href="index.html#notes">教學筆記</a>
+        <a class="junior-link" href="junior.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6C10 4.5 7 4 3.5 4.5v14C7 18 10 18.5 12 20c2-1.5 5-2 8.5-1.5v-14C17 4 14 4.5 12 6z" fill="currentColor" opacity=".25"/><path d="M12 6C10 4.5 7 4 3.5 4.5v14C7 18 10 18.5 12 20c2-1.5 5-2 8.5-1.5v-14C17 4 14 4.5 12 6zM12 6v14" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>國中數學</a>
+        <a href="notes.html" aria-current="page">重點筆記</a>
+        <a class="contest-link" href="competitions.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h10v5a5 5 0 0 1-10 0z" fill="currentColor"/><path d="M7 5H3.5a3.5 3.5 0 0 0 3.8 4M17 5h3.5a3.5 3.5 0 0 1-3.8 4M12 13v4M8 21h8l-1-4H9z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>帶學生征戰比賽</a>
+        <a class="cta cta-teacher" href="https://it-s-my-turn-to-be-teacher.web.app/" target="_blank" rel="noopener">鳳梨數學練功坊 <span aria-hidden="true">↗</span></a>
+        <a class="cta" href="practice.html">數學練習場</a>
+      </div>
+      <button class="theme" id="themeBtn" type="button" aria-label="切換深淺色">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 0 0 18z" fill="currentColor"/></svg>
+      </button>
+      <button class="menu-btn" id="menuBtn" type="button" aria-label="開啟選單" aria-expanded="false" aria-controls="menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 頁首 -->
+  <section class="n-hero lattice" id="hero">
+    <div class="wrap n-hero-grid">
+      <div>
+        <a class="back-link" href="index.html">← 回到小教室</a>
+        <h1 class="reveal">數學<br><span class="hl">重點筆記</span></h1>
+        <p class="lead reveal" style="--d:.1s">從國小到國中，把每個單元最重要的觀念、公式、例題和常見錯誤整理在一起。看到需要的筆記，按一下就能列印成講義。</p>
+        <div class="n-stats reveal" style="--d:.2s" id="nStats"></div>
+      </div>
+      <div class="n-hero-art" aria-hidden="true">
+        <div class="polaroid"><img src="assets/featured/math-notes.webp" alt=""></div>
+        <svg class="j-pine" viewBox="0 0 200 260"><use href="#pine"/></svg>
+      </div>
+    </div>
+    <svg class="wave-edge" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0 46C180 10 330 10 520 40S900 84 1100 50S1340 14 1440 30V80H0Z"/></svg>
+  </section>
+
+  <!-- 筆記列表 -->
+  <section class="sec" id="library">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="tag reveal"><svg viewBox="0 0 200 260" aria-hidden="true"><use href="#pine"/></svg>筆記庫</div>
+        <h2 class="reveal" style="--d:.1s">挑一份筆記，<em>印出來帶著走</em></h2>
+        <p class="reveal" style="--d:.2s">勾選想要的筆記，可以一次列印好幾份；也可以只印題目，當作練習卷。</p>
+      </div>
+      <div class="n-filter">
+        <div class="grade-tabs" id="stageTabs" role="tablist" aria-label="選擇學段"></div>
+        <label class="search d-search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+          <input id="nq" type="search" placeholder="搜尋單元，例如：分數、畢氏定理" aria-label="搜尋筆記">
+        </label>
+      </div>
+      <div class="grade-chips" id="gradeChips" aria-label="選擇年級"></div>
+      <div id="noteGroups"></div>
+      <p class="d-empty" id="nEmpty" hidden>找不到相關的筆記，換個關鍵字試試看。</p>
+    </div>
+  </section>
+
+  <!-- 列印說明 -->
+  <section class="sec how-sec lattice" id="how">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="tag reveal">怎麼列印</div>
+        <h2 class="reveal" style="--d:.1s">三個步驟，<em>做成自己的講義</em></h2>
+      </div>
+      <ol class="how">
+        <li class="reveal"><b>勾選筆記</b><span>在筆記卡片上勾「加入列印」，可以跨年級一次選好幾份。</span></li>
+        <li class="reveal" style="--d:.1s"><b>選擇版本</b><span>「完整版」附例題解答；「練習版」只印題目，留空白給孩子寫。</span></li>
+        <li class="reveal" style="--d:.2s"><b>按下列印</b><span>每份筆記會從新的一頁開始，也可以在列印視窗選「另存為 PDF」。</span></li>
+      </ol>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-top">
+      <div>
+        <p class="big reveal">每個孩子都能學會數學，<br>只是需要<em>對的講法</em>。</p>
+        <nav class="foot-links" aria-label="頁尾選單">
+          <a href="index.html#about">關於我</a><a href="index.html#milestones">里程碑</a><a href="index.html#notes">教學筆記</a><a href="junior.html">國中數學專區</a><a href="notes.html">重點筆記</a><a href="index.html#album">相簿</a><a href="index.html#tools">教學工具</a><a href="competitions.html">帶學生征戰比賽</a><a href="https://it-s-my-turn-to-be-teacher.web.app/" target="_blank" rel="noopener">鳳梨數學練功坊</a><a href="practice.html">數學練習場</a><a href="index.html#follow">找到我</a>
+        </nav>
+      </div>
+      <svg class="foot-mascot" aria-hidden="true" viewBox="0 0 200 260"><use href="#pine"/></svg>
+    </div>
+    <div class="foot-bot">
+      <span>© <span id="year"></span> <span id="footBrand">鳳梨老師的數學小教室</span></span>
+      <button class="to-top" type="button" id="toTop">回到頂端 ↑</button>
+    </div>
+  </div>
+</footer>
+
+
+<!-- 筆記內容 -->
+<dialog class="note-dialog" id="noteDlg" aria-labelledby="ndTitle">
+  <div class="nd-bar">
+    <span class="nd-grade" id="ndGrade"></span>
+    <button class="icon-btn" type="button" id="ndClose" aria-label="關閉"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  </div>
+  <div class="nd-body" id="ndBody"></div>
+  <div class="nd-foot">
+    <button class="btn" type="button" id="ndPrint">列印這份筆記</button>
+    <label class="nd-check"><input type="checkbox" id="ndPick"> 加入列印清單</label>
+    <button class="text-btn" type="button" id="ndShare">複製連結</button>
+  </div>
+</dialog>
+
+<!-- 列印清單（勾選後出現在畫面下方） -->
+<div class="print-bar" id="printBar" hidden>
+  <span class="pb-count" id="pbCount"></span>
+  <div class="pb-mode" role="radiogroup" aria-label="列印版本">
+    <label><input type="radio" name="pmode" value="full" checked> 完整版</label>
+    <label><input type="radio" name="pmode" value="practice"> 練習版（不印解答）</label>
+  </div>
+  <button class="btn yellow" type="button" id="pbPrint">列印 <span class="arr">→</span></button>
+  <button class="text-btn" type="button" id="pbClear">清除</button>
+</div>
+
+<!-- 列印時才會出現的內容 -->
+<div id="printArea" aria-hidden="true"></div>
+<script src="data/site.js?v=2026.12.03-1"></script>
+<script src="data/notes.js?v=2026.12.03-1"></script>
+<script src="assets/common.js?v=2026.12.03-1"></script>
+<script>
+(function(){
+  const NOTES = (window.NOTES || []).filter(n => n && n.id && n.unit);
+  const $ = id => document.getElementById(id), esc = PM.esc;
+  const STAGES = [['all', '全部'], ['elementary', '國小'], ['junior', '國中']];
+  const GRADE_ORDER = ['一年級', '二年級', '三年級', '四年級', '五年級', '六年級', '國一', '國二', '國三'];
+  const GRADE_COLOR = g => ({ '國一': 'yellow', '國二': 'sky', '國三': 'leaf' })[g] || ['coral', 'berry', 'yellow', 'sky', 'leaf', 'coral'][GRADE_ORDER.indexOf(g) % 6] || 'yellow';
+  const SITE_URL = 'https://pineapple-08081.github.io/pineapplemathweb/notes.html';
+  const rich = s => esc(s).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>');
+  const ready = NOTES.filter(n => !n.soon);
+  const byId = Object.fromEntries(NOTES.map(n => [n.id, n]));
+  $('year').textContent = new Date().getFullYear();
+
+  $('nStats').innerHTML = [
+    ['國小', ready.filter(n => n.stage === 'elementary').length],
+    ['國中', ready.filter(n => n.stage === 'junior').length]
+  ].map(([k, v]) => `<span class="sum-chip plain"><b>${k}筆記 ${v} 份</b></span>`).join('') +
+    `<span class="sum-chip plain"><b>持續更新中</b></span>`;
+
+  /* ---------- 篩選與列表 ---------- */
+  let stage = 'all', grade = 'all', q = '';
+  let picked = new Set();
+  try { picked = new Set(JSON.parse(localStorage.getItem('pm-print') || '[]').filter(id => byId[id] && !byId[id].soon)); } catch(e){}
+  const savePicked = () => { try { localStorage.setItem('pm-print', JSON.stringify([...picked])); } catch(e){} };
+
+  $('stageTabs').innerHTML = STAGES.map(([k, n]) => `<button type="button" role="tab" data-s="${k}" aria-selected="${k === 'all'}">${n}</button>`).join('');
+  function grades(){
+    return GRADE_ORDER.filter(g => NOTES.some(n => n.grade === g && (stage === 'all' || n.stage === stage)))
+      .concat([...new Set(NOTES.map(n => n.grade))].filter(g => !GRADE_ORDER.includes(g)));
+  }
+  function renderChips(){
+    $('gradeChips').innerHTML = [['all', '全部年級'], ...grades().map(g => [g, g])].map(([k, n]) =>
+      `<button type="button" data-g="${esc(k)}" aria-pressed="${k === grade}">${esc(n)}</button>`).join('');
+  }
+  const text = n => [n.unit, n.grade, n.summary, ...(n.points || []), ...(n.formulas || []).map(f => f.label + f.text), ...(n.examples || []).map(e => e.q)].join(' ').toLowerCase();
+  function card(n, i){
+    const c = GRADE_COLOR(n.grade);
+    if (n.soon) return `<article class="n-card soon reveal" style="--d:${i * .05}s">
+        <div class="n-top" data-c="${c}"><span class="n-grade">${esc(n.grade)}</span></div>
+        <h3>${esc(n.unit)}</h3><p>${esc(n.summary || '')}</p>
+        <span class="n-soon">整理中，敬請期待</span>
+      </article>`;
+    return `<article class="n-card reveal" style="--d:${i * .05}s">
+        <div class="n-top" data-c="${c}"><span class="n-grade">${esc(n.grade)}</span>${(n.examples || []).length ? `<span class="n-meta">例題 ${n.examples.length}</span>` : ''}</div>
+        <h3>${esc(n.unit)}</h3>
+        <p>${esc(n.summary || '')}</p>
+        <div class="n-actions">
+          <button class="btn" type="button" data-open="${esc(n.id)}">看筆記 <span class="arr">→</span></button>
+          <label class="n-pick"><input type="checkbox" data-pick="${esc(n.id)}"${picked.has(n.id) ? ' checked' : ''}> 加入列印</label>
+        </div>
+      </article>`;
+  }
+  function render(){
+    const list = NOTES.filter(n => (stage === 'all' || n.stage === stage) && (grade === 'all' || n.grade === grade) && (!q || text(n).includes(q)));
+    // 依國小、國中分組；同一組裡已完成的筆記排前面，再依年級排序
+    const rank = n => (n.soon ? 100 : 0) + (GRADE_ORDER.indexOf(n.grade) + 1 || 50);
+    const groups = [['elementary', '國小', 'coral'], ['junior', '國中', 'sky']]
+      .map(([k, name, c]) => [name, c, list.filter(n => n.stage === k).sort((a, b) => rank(a) - rank(b))]).filter(([, , l]) => l.length);
+    $('noteGroups').innerHTML = groups.map(([name, c, l]) => {
+      const done = l.filter(n => !n.soon).length, soon = l.length - done;
+      return `<div class="n-group">
+        <h3 class="n-group-title"><span class="dot" data-c="${c}"></span>${name}數學<small>${done} 份筆記${soon ? `・${soon} 份整理中` : ''}</small></h3>
+        <div class="n-grid">${l.map(card).join('')}</div>
+      </div>`;
+    }).join('');
+    $('nEmpty').hidden = list.length > 0;
+    PM.observe($('noteGroups'));
+  }
+  $('stageTabs').addEventListener('click', e => {
+    const b = e.target.closest('[data-s]'); if (!b) return;
+    stage = b.dataset.s; grade = 'all';
+    [...$('stageTabs').children].forEach(x => x.setAttribute('aria-selected', x === b));
+    renderChips(); render();
+  });
+  $('gradeChips').addEventListener('click', e => {
+    const b = e.target.closest('[data-g]'); if (!b) return;
+    grade = b.dataset.g; renderChips(); render();
+  });
+  $('nq').addEventListener('input', e => { q = e.target.value.trim().toLowerCase(); render(); });
+  $('noteGroups').addEventListener('click', e => { const b = e.target.closest('[data-open]'); if (b) openNote(b.dataset.open); });
+  $('noteGroups').addEventListener('change', e => { const c = e.target.closest('[data-pick]'); if (c) setPicked(c.dataset.pick, c.checked); });
+
+  /* ---------- 列印清單 ---------- */
+  function setPicked(id, on){
+    on ? picked.add(id) : picked.delete(id);
+    savePicked();
+    document.querySelectorAll(`[data-pick="${CSS.escape(id)}"]`).forEach(c => c.checked = on);
+    if (dlg.open && dlg.dataset.id === id) $('ndPick').checked = on;
+    paintBar();
+  }
+  function paintBar(){
+    $('printBar').hidden = picked.size === 0;
+    $('pbCount').textContent = `已選 ${picked.size} 份筆記`;
+  }
+  $('pbClear').addEventListener('click', () => { [...picked].forEach(id => setPicked(id, false)); });
+  $('pbPrint').addEventListener('click', () => {
+    const order = NOTES.map(n => n.id).filter(id => picked.has(id));
+    printNotes(order.map(id => byId[id]), document.querySelector('input[name="pmode"]:checked').value === 'practice');
+  });
+
+  /* ---------- 筆記內容（畫面與列印共用） ---------- */
+  function noteHTML(n, opts = {}){
+    const practice = opts.practice;
+    return `
+      <header class="nt-head">
+        <span class="nt-grade">${esc(n.grade)}・${n.stage === 'junior' ? '國中' : '國小'}數學</span>
+        <h2 class="nt-title"${opts.titleId ? ` id="${opts.titleId}"` : ''}>${esc(n.unit)}</h2>
+        ${n.summary ? `<p class="nt-sum">${esc(n.summary)}</p>` : ''}
+      </header>
+      ${(n.points || []).length ? `<section class="nt-sec"><h3>📌 重點整理</h3><ul class="nt-points">${n.points.map(p => `<li>${rich(p)}</li>`).join('')}</ul></section>` : ''}
+      ${(n.formulas || []).length ? `<section class="nt-sec"><h3>公式與觀念</h3><div class="nt-formulas">${n.formulas.map(f => `<div class="nt-f"><span>${esc(f.label)}</span><b>${rich(f.text)}</b></div>`).join('')}</div></section>` : ''}
+      ${(n.images || []).length ? `<section class="nt-sec nt-imgs">${n.images.map(im => `<figure><img src="${esc(im.src)}" alt="${esc(im.caption || n.unit)}" loading="lazy">${im.caption ? `<figcaption>${esc(im.caption)}</figcaption>` : ''}</figure>`).join('')}</section>` : ''}
+      ${(n.examples || []).length ? `<section class="nt-sec"><h3>例題練習</h3><ol class="nt-ex">${n.examples.map(e => `<li><p class="nt-q">${rich(e.q)}</p>${practice
+          ? '<div class="nt-blank"></div>'
+          : opts.screen
+            ? `<details><summary>看解答</summary><p class="nt-a">${rich(e.a)}</p></details>`
+            : `<p class="nt-a"><b>解答</b>${rich(e.a)}</p>`}</li>`).join('')}</ol></section>` : ''}
+      ${(n.mistakes || []).length ? `<section class="nt-sec"><h3>常見錯誤</h3><ul class="nt-mis">${n.mistakes.map(m => `<li>${rich(m)}</li>`).join('')}</ul></section>` : ''}
+      ${n.tip ? `<section class="nt-sec nt-tip"><h3>🍍 鳳梨老師的叮嚀</h3><p>${rich(n.tip)}</p></section>` : ''}
+      ${n.video && opts.screen ? `<p class="nt-video"><a href="${esc(n.video)}" target="_blank" rel="noopener">▶ 看一分鐘觀念影片</a></p>` : ''}`;
+  }
+
+  const dlg = $('noteDlg');
+  function openNote(id){
+    const n = byId[id];
+    if (!n || n.soon) return;
+    dlg.dataset.id = id;
+    $('ndGrade').textContent = `${n.grade}・${n.unit}`;
+    $('ndGrade').dataset.c = GRADE_COLOR(n.grade);
+    $('ndBody').innerHTML = noteHTML(n, { screen: true, titleId: 'ndTitle' });
+    $('ndBody').scrollTop = 0;
+    $('ndPick').checked = picked.has(id);
+    if (!dlg.open) dlg.showModal();
+    history.replaceState(null, '', '#note=' + encodeURIComponent(id));
+  }
+  dlg.addEventListener('close', () => history.replaceState(null, '', location.pathname + location.search));
+  dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+  $('ndClose').addEventListener('click', () => dlg.close());
+  $('ndPick').addEventListener('change', e => setPicked(dlg.dataset.id, e.target.checked));
+  $('ndPrint').addEventListener('click', () => printNotes([byId[dlg.dataset.id]], false));
+  $('ndShare').addEventListener('click', async () => {
+    const url = location.href.split('#')[0] + '#note=' + encodeURIComponent(dlg.dataset.id);
+    try { await navigator.clipboard.writeText(url); $('ndShare').textContent = '已複製！'; }
+    catch(e){ prompt('複製這個連結：', url); }
+    setTimeout(() => $('ndShare').textContent = '複製連結', 1600);
+  });
+
+  /* ---------- 列印：把要印的筆記放進 #printArea，列印樣式只顯示這一塊 ---------- */
+  function printNotes(list, practice){
+    list = list.filter(n => n && !n.soon);
+    if (!list.length) return;
+    const today = new Date();
+    const date = `${today.getFullYear()}.${today.getMonth() + 1}.${today.getDate()}`;
+    $('printArea').innerHTML = list.map(n => `
+      <article class="p-page">
+        <div class="p-brand"><span>🍍 鳳梨老師的數學小教室・重點筆記${practice ? '（練習版）' : ''}</span><span>姓名：＿＿＿＿＿＿　日期：＿＿＿＿</span></div>
+        ${noteHTML(n, { practice })}
+        <div class="p-foot">${esc(SITE_URL)}#note=${esc(n.id)}　・　列印日期 ${date}</div>
+      </article>`).join('');
+    const imgs = [...$('printArea').querySelectorAll('img')];
+    Promise.all(imgs.map(im => im.complete ? 0 : new Promise(r => { im.onload = im.onerror = r; }))).then(() => {
+      document.body.classList.add('printing');
+      window.print();
+    });
+  }
+  addEventListener('afterprint', () => { document.body.classList.remove('printing'); $('printArea').innerHTML = ''; });
+
+  renderChips(); render(); paintBar();
+  const h = decodeURIComponent(location.hash.slice(1));
+  if (h.startsWith('note=')) openNote(h.slice(5));
+  requestAnimationFrame(() => $('hero').classList.add('in'));
+})();
+</script>
+</body>
+</html>

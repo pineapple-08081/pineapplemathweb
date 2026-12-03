@@ -8,10 +8,12 @@
 | --- | --- |
 | `index.html` | 品牌首頁（看板、教學特色、里程碑、相簿、教學筆記、社群連結） |
 | `junior.html` | 國中數學專區：會考倒數、每日三題、國一到國三重點筆記、學習資源 |
+| `notes.html` | 數學重點筆記：國小、國中重點筆記庫，可勾選多份一起列印（完整版／練習版） |
 | `competitions.html` | 帶學生征戰比賽：得獎紀錄、培訓方式、培訓日記、比賽相簿 |
 | `practice.html` | 數學練習場（原本的 index.html 搬到這裡） |
 | `data/site.js` | 自我介紹、社群連結、文章分類與自動分類關鍵字 |
 | `data/articles.js` | 文章資料（271 篇精選，從 Threads 匯出檔人工挑選並分類） |
+| `data/notes.js` | 重點筆記的內容 |
 | `data/daily.js` | 每日三題的資料（匯入工具自動整理，顯示在國中數學專區） |
 | `assets/site.css`、`assets/common.js` | 全站共用的樣式與互動（導覽列、深淺色、進場動畫、照片牆） |
 | `assets/featured/` | 鳳梨看板的配圖（AI 生成插圖，Z-Image Turbo） |
@@ -112,6 +114,21 @@ python3 tools/import_threads.py posts.txt
 - `elementary`：國小 3–6 年級筆記的入口
 
 每日三題不用手動維護：匯入 Threads 時會自動把「每日三題」和「本日觀念」的貼文配對，依序當作國一、國二、國三的觀念。題目和詳解的圖片在 Threads 上，匯出檔裡沒有圖片網址。
+
+## 數學重點筆記（可列印）
+
+`notes.html`，內容寫在 `data/notes.js`，一份筆記是一個 `{ }`：
+
+- `id`（英文、不能重複）、`stage`（`"elementary"` 國小／`"junior"` 國中）、`grade`（例如 `"五年級"`、`"國一"`）、`unit`、`summary`
+- `points` 重點條列（用 `**粗體**` 標出關鍵字）、`formulas` 公式框、`examples` 例題（`q` 題目、`a` 解答）、`mistakes` 常見錯誤、`tip` 鳳梨老師的叮嚀
+- `images`：也可以直接放整理好的筆記圖片（放在 `assets/notes/`）
+- `soon: true`：還在整理中，只顯示「整理中」的卡片
+
+列印功能：
+
+- 每份筆記都可以單獨列印，也可以勾選多份一起印，每份從新的一頁開始
+- 「完整版」附例題解答；「練習版」不印解答，留空白讓孩子寫
+- 列印的頁面上方有姓名、日期欄，下方有筆記網址
 
 ## 鳳梨看板（首頁輪播）
 
