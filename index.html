@@ -4,825 +4,461 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>鳳梨老師的數學小教室</title>
-<meta name="description" content="給安親班老師和家長的動腦活動、解題方法與帶班心法：幾A幾B、成語挑戰、創意寫手、新聞閱讀測驗與國中數學解題。">
+<meta name="description" content="安親班老師鳳梨的數學網站：免費的考卷、學習單、重點筆記、講解影片，還有可以直接玩的動腦題。國小到國中都有。">
 <meta property="og:title" content="鳳梨老師的數學小教室">
-<meta property="og:description" content="用創意和聯想，帶孩子愛上邏輯思考。">
-<meta name="theme-color" content="#FFC83D">
-<link rel="canonical" href="https://pineapple-08081.github.io/pineapplemathweb/">
+<meta property="og:description" content="安親班老師鳳梨的數學網站：免費的考卷、學習單、重點筆記、講解影片，還有可以直接玩的動腦題。國小到國中都有。">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="鳳梨老師的數學小教室">
 <meta property="og:url" content="https://pineapple-08081.github.io/pineapplemathweb/">
 <meta property="og:image" content="https://pineapple-08081.github.io/pineapplemathweb/assets/featured/teacher-turn.webp">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22><path d=%22M16 11C14 7 11 5 8 4.5C10 8 12 10 14.5 12M16 11c0-4 .5-7 2-9.5c0 3.5-.3 6.5-.8 9.5M16 11.5c2.5-3 5-4.3 8-4.5c-2.5 2.2-4.5 4-6.5 5.5%22 fill=%22%234C9A4A%22/><ellipse cx=%2216%22 cy=%2221%22 rx=%229.5%22 ry=%2210%22 fill=%22%23FFC83D%22 stroke=%22%233A2E1F%22 stroke-width=%221.8%22/><circle cx=%2212.5%22 cy=%2220.5%22 r=%221.4%22 fill=%22%233A2E1F%22/><circle cx=%2219.5%22 cy=%2220.5%22 r=%221.4%22 fill=%22%233A2E1F%22/><path d=%22M13.5 24q2.5 2 5 0%22 stroke=%22%233A2E1F%22 stroke-width=%221.4%22 fill=%22none%22 stroke-linecap=%22round%22/></svg>">
+<meta name="theme-color" content="#FFC72C">
+<link rel="canonical" href="https://pineapple-08081.github.io/pineapplemathweb/">
+<link rel="icon" type="image/png" href="assets/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=LXGW+WenKai+TC:wght@400;700&family=Fredoka:wght@500;600;700&display=swap" rel="stylesheet">
-<link href="https://fonts.googleapis.com/css2?family=Huninn&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css?v=2026.12.03-1">
-<script>document.documentElement.classList.add('js');</script>
+<link href="https://fonts.googleapis.com/css2?family=Iansui&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css?v=2026.12.31-1">
+<script>try{const t=localStorage.getItem('pm-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 </head>
 <body>
-
-<!-- 鳳梨吉祥物（小圖共用） -->
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <defs>
-    <clipPath id="pineBody"><ellipse cx="100" cy="172" rx="66" ry="76"/></clipPath>
-  </defs>
-  <symbol id="pine" viewBox="0 0 200 260">
-    <g fill="#4C9A4A" stroke="#2F6B33" stroke-width="4" stroke-linejoin="round">
-      <path d="M100 100C84 70 66 52 44 46C62 70 76 88 92 106Z"/>
-      <path d="M100 100C112 70 132 54 158 50C140 72 124 90 110 108Z"/>
-      <path d="M100 102C94 66 98 34 112 12C114 44 112 72 108 104Z"/>
-      <path d="M98 104C80 86 58 82 34 86C58 94 78 104 94 114Z"/>
-      <path d="M104 104C124 88 148 86 170 92C146 98 126 106 110 116Z"/>
-    </g>
-    <ellipse cx="100" cy="172" rx="70" ry="80" fill="#FFC83D" stroke="#3A2E1F" stroke-width="5"/>
-    <g clip-path="url(#pineBody)" stroke="#F5A623" stroke-width="3.5" opacity=".8">
-      <path d="M0 120L160 280M30 90L190 250M60 60L220 220M90 30L250 190M-30 150L130 310"/>
-      <path d="M200 120L40 280M170 90L10 250M140 60L-20 220M110 30L-50 190M230 150L70 310"/>
-    </g>
-    <ellipse cx="66" cy="190" rx="11" ry="7" fill="#FF8E6E" opacity=".7"/>
-    <ellipse cx="134" cy="190" rx="11" ry="7" fill="#FF8E6E" opacity=".7"/>
-    <ellipse cx="78" cy="170" rx="7" ry="9" fill="#3A2E1F"/>
-    <ellipse cx="122" cy="170" rx="7" ry="9" fill="#3A2E1F"/>
-    <circle cx="80.5" cy="166" r="2.4" fill="#fff"/>
-    <circle cx="124.5" cy="166" r="2.4" fill="#fff"/>
-    <path d="M86 192Q100 206 114 192" fill="none" stroke="#3A2E1F" stroke-width="5" stroke-linecap="round"/>
-  </symbol>
-</svg>
+<a class="skip" href="#top">跳到主要內容</a>
 
 <header class="nav" id="nav">
   <div class="wrap">
-    <a class="logo" href="#top" aria-label="回到頂端">
-      <svg viewBox="0 0 200 260" aria-hidden="true"><use href="#pine"/></svg>
-      <span id="navBrand">鳳梨老師的數學小教室</span>
-    </a>
-    <nav class="nav-right" aria-label="主選單">
-      <div class="menu" id="menu">
+    <a class="logo" href="index.html"><img src="assets/photos/2026/logo-drawing.webp" width="223" height="420" alt="">鳳梨老師的數學小教室</a>
+    <div class="nav-right">
+      <nav class="menu" id="menu" aria-label="主選單">
+        <a href="resources.html">資源專區</a>
+        <a href="junior.html">國中數學</a>
+        <a href="articles.html">教學筆記</a>
+        <a href="competitions.html">比賽紀錄</a>
         <a href="index.html#about">關於我</a>
-        <a href="index.html#notes">教學筆記</a>
-        <a class="junior-link" href="junior.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6C10 4.5 7 4 3.5 4.5v14C7 18 10 18.5 12 20c2-1.5 5-2 8.5-1.5v-14C17 4 14 4.5 12 6z" fill="currentColor" opacity=".25"/><path d="M12 6C10 4.5 7 4 3.5 4.5v14C7 18 10 18.5 12 20c2-1.5 5-2 8.5-1.5v-14C17 4 14 4.5 12 6zM12 6v14" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>國中數學</a>
-        <a href="notes.html">重點筆記</a>
-        <a class="contest-link" href="competitions.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h10v5a5 5 0 0 1-10 0z" fill="currentColor"/><path d="M7 5H3.5a3.5 3.5 0 0 0 3.8 4M17 5h3.5a3.5 3.5 0 0 1-3.8 4M12 13v4M8 21h8l-1-4H9z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>帶學生征戰比賽</a>
-        <a class="cta cta-teacher" href="https://it-s-my-turn-to-be-teacher.web.app/" target="_blank" rel="noopener">鳳梨數學練功坊 <span aria-hidden="true">↗</span></a>
-        <a class="cta" href="practice.html">數學練習場</a>
-      </div>
-      <button class="theme" id="themeBtn" type="button" aria-label="切換深淺色">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 0 0 18z" fill="currentColor"/></svg>
-      </button>
-      <button class="menu-btn" id="menuBtn" type="button" aria-label="開啟選單" aria-expanded="false" aria-controls="menu">
-        <span></span><span></span><span></span>
-      </button>
-    </nav>
+        <a class="go" href="https://it-s-my-turn-to-be-teacher.web.app/" target="_blank" rel="noopener">鳳梨數學練功房</a>
+      </nav>
+      <button class="theme" id="themeBtn" type="button">黑板</button>
+      <button class="menu-btn" id="menuBtn" type="button" aria-label="開啟選單" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    </div>
   </div>
 </header>
 
 <main id="top">
 
-  <!-- 主視覺 -->
-  <section class="hero lattice" id="hero">
+  <!-- 改考卷 -->
+  <section class="hero grid-bg">
     <div class="wrap hero-grid">
       <div>
-        <div class="chip-row">
-          <span class="chip">安親班</span><span class="chip">國中數學</span><span class="chip">奧數</span><span class="chip">桌遊</span>
-        </div>
-        <h1 id="headline"></h1>
-        <p class="lead reveal" style="--d:.6s" id="tagline"></p>
-        <div class="actions reveal" style="--d:.75s">
-          <a class="btn" href="#notes">讀教學筆記 <span class="arr">→</span></a>
-          <a class="btn light" href="#daily">來挑戰一題</a>
-          <a class="btn light" href="https://it-s-my-turn-to-be-teacher.web.app/" target="_blank" rel="noopener">鳳梨數學練功坊 <span class="arr">↗</span></a>
+        <h1>拿紅筆，找找看<br>哪裡寫錯了。</h1>
+        <p class="lead">我是鳳梨老師，在安親班帶國小，也教國中數學和奧數。這份考卷有三題寫錯，換你當老師，把錯的圈出來。</p>
+        <div class="btns">
+          <a class="btn" href="resources.html">去資源專區找教材</a>
+          <a class="btn o" href="#about">認識鳳梨老師</a>
         </div>
       </div>
-      <div class="mascot-stage">
-        <span class="bubble pop" style="--d:1s" id="greeting">今天也來動動腦吧！</span>
-        <svg class="mascot" id="heroMascot" viewBox="0 0 200 270" role="img" aria-label="鳳梨老師吉祥物">
-          <g class="leaves" fill="#4C9A4A" stroke="#2F6B33" stroke-width="4" stroke-linejoin="round">
-            <path d="M100 100C84 70 66 52 44 46C62 70 76 88 92 106Z"/>
-            <path d="M100 100C112 70 132 54 158 50C140 72 124 90 110 108Z"/>
-            <path d="M100 102C94 66 98 34 112 12C114 44 112 72 108 104Z"/>
-            <path d="M98 104C80 86 58 82 34 86C58 94 78 104 94 114Z"/>
-            <path d="M104 104C124 88 148 86 170 92C146 98 126 106 110 116Z"/>
-          </g>
-          <path class="wave" d="M38 178C22 168 14 150 18 132" fill="none" stroke="#3A2E1F" stroke-width="6" stroke-linecap="round"/>
-          <path d="M162 186C176 194 184 206 184 220" fill="none" stroke="#3A2E1F" stroke-width="6" stroke-linecap="round"/>
-          <g transform="rotate(28 186 222)"><rect x="180" y="196" width="12" height="44" rx="3" fill="#FF8E6E" stroke="#3A2E1F" stroke-width="3"/><path d="M180 240L186 254L192 240Z" fill="#FFE59A" stroke="#3A2E1F" stroke-width="3" stroke-linejoin="round"/></g>
-          <ellipse cx="100" cy="172" rx="70" ry="80" fill="#FFC83D" stroke="#3A2E1F" stroke-width="5"/>
-          <g clip-path="url(#pineBody)" stroke="#F5A623" stroke-width="3.5" opacity=".8">
-            <path d="M0 120L160 280M30 90L190 250M60 60L220 220M90 30L250 190M-30 150L130 310"/>
-            <path d="M200 120L40 280M170 90L10 250M140 60L-20 220M110 30L-50 190M230 150L70 310"/>
-          </g>
-          <ellipse cx="66" cy="190" rx="11" ry="7" fill="#FF8E6E" opacity=".7"/>
-          <ellipse cx="134" cy="190" rx="11" ry="7" fill="#FF8E6E" opacity=".7"/>
-          <g class="eye"><ellipse cx="78" cy="170" rx="7" ry="9" fill="#3A2E1F"/><circle cx="80.5" cy="166" r="2.4" fill="#fff"/></g>
-          <g class="eye"><ellipse cx="122" cy="170" rx="7" ry="9" fill="#3A2E1F"/><circle cx="124.5" cy="166" r="2.4" fill="#fff"/></g>
-          <path d="M86 192Q100 206 114 192" fill="none" stroke="#3A2E1F" stroke-width="5" stroke-linecap="round"/>
-          <ellipse cx="100" cy="263" rx="52" ry="6" fill="#3A2E1F" opacity=".12"/>
-        </svg>
-        <span class="sticker s1 pop" style="--d:1.1s" aria-hidden="true"><b>+</b></span>
-        <span class="sticker s2 pop" style="--d:1.2s" aria-hidden="true"><b>1A2B</b></span>
-        <span class="sticker s3 pop" style="--d:1.3s" aria-hidden="true"><b>成語</b></span>
-        <span class="sticker s4 pop" style="--d:1.4s" aria-hidden="true"><b>×</b></span>
-        <span class="sticker s5 pop" style="--d:1.5s" aria-hidden="true"><b>?</b></span>
-      </div>
-    </div>
-    <svg class="wave-edge" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0 46C180 10 330 10 520 40S900 84 1100 50S1340 14 1440 30V80H0Z"/></svg>
-  </section>
-
-  <!-- 鳳梨看板：人氣貼文輪播 -->
-  <section class="board" aria-label="鳳梨看板">
-    <div class="wrap">
-      <div class="board-card" id="board" aria-roledescription="carousel">
-        <div class="board-top">
-          <div class="board-title"><svg viewBox="0 0 200 260" aria-hidden="true"><use href="#pine"/></svg><span>鳳梨看板</span></div>
-          <div class="bars" id="bars" role="tablist" aria-label="選擇看板"></div>
-          <div class="board-ctrl">
-            <button type="button" id="bPrev" aria-label="上一則"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M15 18l-6-6 6-6"/></svg></button>
-            <button type="button" id="bPause" aria-label="暫停輪播"></button>
-            <button type="button" id="bNext" aria-label="下一則"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M9 18l6-6-6-6"/></svg></button>
+      <div class="exam paper" id="exam" role="group" aria-label="可以批改的考卷">
+        <div class="exam-top">
+          <div><b>數學小考</b><small>姓名<u>鳳梨同學</u></small></div>
+          <div class="score">得分<span id="score"></span></div>
+        </div>
+        <div class="qs">
+          <button class="q" type="button" data-wrong="1" data-n="1"><span class="qt"><span class="no">1.</span>36 × 7 =</span><span class="ans">232<svg viewBox="0 0 100 50" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" vector-effect="non-scaling-stroke" d="M70 5C40 -2 6 6 4 26C2 44 34 50 62 47C90 44 100 32 95 18C90 6 62 2 38 7"/></svg></span><span class="fix">252</span></button>
+          <button class="q" type="button" data-wrong="0" data-n="2"><span class="qt"><span class="no">2.</span>3.5 公斤等於</span><span class="ans">3500 公克</span><svg class="tick" viewBox="0 0 34 30" aria-hidden="true"><path d="M4 16l9 10L31 4"/></svg></button>
+          <button class="q" type="button" data-wrong="1" data-n="3"><span class="qt"><span class="no">3.</span><span class="fr">1/2 + 1/3 =</span></span><span class="ans">2/5<svg viewBox="0 0 100 50" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" vector-effect="non-scaling-stroke" d="M70 5C40 -2 6 6 4 26C2 44 34 50 62 47C90 44 100 32 95 18C90 6 62 2 38 7"/></svg></span><span class="fix">5/6</span></button>
+          <button class="q" type="button" data-wrong="0" data-n="4"><span class="qt"><span class="no">4.</span>45 ÷ 0.9 =</span><span class="ans">50</span><svg class="tick" viewBox="0 0 34 30" aria-hidden="true"><path d="M4 16l9 10L31 4"/></svg></button>
+          <button class="q" type="button" data-wrong="1" data-n="5"><span class="qt"><span class="no">5.</span>−3² =</span><span class="ans">9<svg viewBox="0 0 100 50" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" vector-effect="non-scaling-stroke" d="M70 5C40 -2 6 6 4 26C2 44 34 50 62 47C90 44 100 32 95 18C90 6 62 2 38 7"/></svg></span><span class="fix">−9</span></button>
+          <button class="q" type="button" data-wrong="0" data-n="6"><span class="qt"><span class="no">6.</span>0.25 寫成最簡分數</span><span class="ans">1/4</span><svg class="tick" viewBox="0 0 34 30" aria-hidden="true"><path d="M4 16l9 10L31 4"/></svg></button>
+        </div>
+        <div class="exam-msg">
+          <div>
+            <p id="examMsg" aria-live="polite">覺得哪一題寫錯，就點哪一題。</p>
+            <div class="exam-end" id="examEnd" hidden><a class="btn" href="https://it-s-my-turn-to-be-teacher.web.app/" target="_blank" rel="noopener">到練功房再改一份</a><button class="text-btn" type="button" id="examAgain">擦掉重來</button></div>
           </div>
+          <button class="text-btn" type="button" id="examGive">看答案</button>
         </div>
-        <div class="stage" id="stage"></div>
       </div>
     </div>
   </section>
 
-  <!-- 三把鑰匙：創意、聯想、邏輯 -->
-  <section class="sec" id="keys">
+  <!-- 填空題：幫忙找資源 -->
+  <section class="sec finder" id="find" style="padding-top:var(--gap)">
+    <div class="wrap">
+      <h2 class="sr">找教材</h2>
+      <p class="finder-line">我<select id="fWho" aria-label="你是誰">
+          <option value="國小">家裡有國小生</option><option value="國一">要讀國一數學</option><option value="國二">要讀國二數學</option><option value="國三">要讀國三數學</option><option value="老師">是安親班老師</option>
+        </select>，想找<select id="fWant" aria-label="想找什麼">
+          <option value="sheet">可以印的考卷和學習單</option><option value="note">考前的重點整理</option><option value="video,song">講解影片和數學歌</option><option value="game,tool">可以玩的數學</option>
+        </select>。</p>
+      <ul class="rows" id="fRows" aria-live="polite"></ul>
+      <p class="finder-foot" id="fFoot"></p>
+    </div>
+  </section>
+
+  <!-- 聯絡簿、練功房 -->
+  <section class="sec">
+    <div class="wrap two">
+      <div>
+        <table class="book-table">
+          <caption><h2>聯絡簿</h2></caption>
+          <thead><tr><th scope="col">日期</th><th scope="col">最近做了什麼</th><th scope="col">老師</th></tr></thead>
+          <tbody id="updates"></tbody>
+        </table>
+      </div>
+      <aside class="lgf">
+        <h2>鳳梨數學練功房</h2>
+        <p>國小 1 年級到國中 9 年級的免費練習網站。改考卷、看圖解、跟同學對戰，練累了去鳳梨國小抓蟲、釣魚。</p>
+        <a class="btn" href="https://it-s-my-turn-to-be-teacher.web.app/" target="_blank" rel="noopener">進入練功房</a>
+        <div class="shots">
+          <img src="assets/photos/2026/lgf-campus.webp" width="338" height="595" alt="練功房裡的鳳梨國小：鳳梨同學拿著捕蟲網站在雪地上" loading="lazy">
+          <img src="assets/photos/2026/lgf-battle.webp" width="720" height="601" alt="練功房的線上挑戰，教室大螢幕上正在比指數律" loading="lazy">
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 抽一題 -->
+  <section class="sec" id="puzzle">
     <div class="wrap">
       <div class="sec-head">
-        <div class="tag reveal"><svg viewBox="0 0 200 260" aria-hidden="true"><use href="#pine"/></svg>鳳梨老師的教學特色</div>
-        <h2 class="reveal" style="--d:.1s">打開數學的<em>三把鑰匙</em></h2>
-        <p class="reveal" style="--d:.2s">孩子不是不會，只是還沒找到入口。我用這三把鑰匙，陪他們走進數學。</p>
+        <h2>下課前五分鐘，玩一題</h2>
+        <p>這些都是我在教室裡真的玩過的題目，國小中年級以上就可以挑戰。</p>
       </div>
-      <div class="keys" id="keysGrid"></div>
+      <div class="pz">
+        <div class="pz-tabs" id="pzTabs" role="tablist" aria-label="選一種題目">
+          <button type="button" role="tab" id="t-ab" data-g="ab" aria-controls="pzBody">幾A幾B<small>猜四個數字</small></button>
+          <button type="button" role="tab" id="t-p24" data-g="p24" aria-controls="pzBody">24 點<small>四張牌算出 24</small></button>
+          <button type="button" role="tab" id="t-e8" data-g="e8" aria-controls="pzBody">8 個 8<small>加起來要 1000</small></button>
+          <button type="button" role="tab" id="t-sen" data-g="sen" aria-controls="pzBody">重組句子<small>把字排回一句話</small></button>
+          <button type="button" class="draw" id="pzDraw">不知道選哪個，幫我抽</button>
+        </div>
+        <div class="pz-body paper" id="pzBody" role="tabpanel" tabindex="-1"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2026 作業簿 -->
+  <section class="sec" id="year2026">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>2026，一個月一頁</h2>
+        <p>這一年在教室裡拍的照片，和當下寫的話。點照片可以放大。</p>
+      </div>
+      <div class="yb">
+        <div class="yb-tabs" id="ybTabs" role="tablist" aria-label="選擇月份"></div>
+        <div class="yb-cover"><div class="yb-spread paper" id="ybSpread" role="tabpanel" aria-label="作業簿內頁"></div></div>
+        <div class="yb-ctrl"><button class="btn o" type="button" id="ybPrev">上一頁</button><span class="num" id="ybNo" aria-live="polite"></span><button class="btn o" type="button" id="ybNext">下一頁</button></div>
+      </div>
     </div>
   </section>
 
   <!-- 關於我 -->
-  <section class="about sec lattice" id="about">
+  <section class="sec" id="about">
     <div class="wrap about-grid">
-      <figure class="polaroid reveal">
-        <span class="tape" aria-hidden="true"></span>
-        <div class="ph" id="portrait"><svg viewBox="0 0 200 260" aria-hidden="true"><use href="#pine"/></svg></div>
-        <figcaption class="cap">鳳梨老師報到！</figcaption>
-      </figure>
-      <div class="letter">
-        <div class="sec-head">
-          <div class="tag reveal">關於我</div>
-          <h2 class="reveal" style="--d:.1s" id="aboutTitle">成績不是絕對，<br><em>過程大於結果</em></h2>
+      <div>
+        <div class="kids" id="kids">
+          <button type="button" data-i="0" class="paper" aria-label="放大：用蠟筆畫的鳳梨老師"><img src="assets/photos/2026/0505.webp" alt="孩子用蠟筆畫的鳳梨老師：刺刺的頭髮、眼鏡、張嘴在講課" style="object-position:52% 50%" loading="lazy"></button>
+          <button type="button" data-i="1" class="paper" aria-label="放大：便利貼上的鳳梨老師"><img src="assets/photos/2026/0303.webp" alt="孩子在綠色便利貼上畫的鳳梨老師" loading="lazy"></button>
+          <button type="button" data-i="2" class="paper" aria-label="放大：課本上的鳳梨人"><img src="assets/photos/2026/0605.webp" alt="孩子在課本空白處畫的鳳梨人" loading="lazy"></button>
         </div>
-        <div id="aboutText"></div>
-        <div class="sign reveal" id="sign">— 鳳梨老師</div>
-        <dl class="facts reveal" id="facts"></dl>
+        <p class="kids-cap">學生眼中的我。三張都是孩子畫的。</p>
       </div>
-    </div>
-  </section>
-
-  <!-- 里程碑 -->
-  <section class="sec" id="milestones">
-    <div class="wrap">
-      <div class="sec-head">
-        <div class="tag reveal"><svg viewBox="0 0 200 260" aria-hidden="true"><use href="#pine"/></svg>一路走來</div>
-        <h2 class="reveal" style="--d:.1s">鳳梨老師的<em>里程碑</em></h2>
-        <p class="reveal" style="--d:.2s">從受到好老師的幫助，到帶著學生站上比賽舞台。每一步，都是和孩子們一起走出來的。</p>
-      </div>
-      <div class="road" id="road">
-        <div class="road-track" aria-hidden="true"><i id="roadFill"></i></div>
-        <svg class="road-pine" id="roadPine" viewBox="0 0 200 260" aria-hidden="true"><use href="#pine"/></svg>
-        <ol class="road-list" id="roadList"></ol>
-      </div>
-      <div class="road-cta reveal"><a class="btn yellow" href="competitions.html">看帶學生征戰比賽的紀錄 <span class="arr">→</span></a></div>
-    </div>
-  </section>
-
-  <!-- 教室相簿 -->
-  <section class="album sec lattice" id="album">
-    <div class="wrap">
-      <div class="sec-head">
-        <div class="tag reveal">教室相簿</div>
-        <h2 class="reveal" style="--d:.1s">教室裡的<em>小時光</em></h2>
-        <p class="reveal" style="--d:.2s">上課的白板、孩子們的作品、戶外教學，還有比賽的每個瞬間。</p>
-      </div>
-      <div class="gallery" id="gallery"></div>
-      <p class="gallery-note" id="galleryNote" hidden>照片整理中，很快就會貼上來！</p>
-    </div>
-  </section>
-
-  <!-- 教學筆記 -->
-  <section class="sec" id="notes">
-    <div class="wrap">
-      <div class="sec-head">
-        <div class="tag reveal"><svg viewBox="0 0 200 260" aria-hidden="true"><use href="#pine"/></svg>從 Threads 精選整理</div>
-        <h2 class="reveal" style="--d:.1s">鳳梨老師的<em>教學筆記</em></h2>
-        <p class="reveal" style="--d:.2s">挑出對安親班老師和家長最有幫助的分享，依主題分好類。看到有用的，歡迎轉給同事和朋友。</p>
-      </div>
-      <div class="tools reveal">
-        <div class="tabs" id="tabs" role="tablist" aria-label="文章主題"></div>
-        <label class="search">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
-          <input id="q" type="search" placeholder="搜尋：幾A幾B、雕字、方程式…" aria-label="搜尋文章">
-        </label>
-      </div>
-      <div class="notebook reveal">
-        <div class="cat-desc" id="catDesc"></div>
-        <div class="list" id="list" aria-live="polite"></div>
-        <div class="more-wrap"><button class="btn yellow" id="moreBtn" type="button" hidden>再翻幾頁</button></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- 教學工具 -->
-  <section class="sec" id="tools">
-    <div class="wrap">
-      <div class="sec-head">
-        <div class="tag reveal"><svg viewBox="0 0 200 260" aria-hidden="true"><use href="#pine"/></svg>我的教學工具</div>
-        <h2 class="reveal" style="--d:.1s">自己做的小工具，<em>讓複習變好玩</em></h2>
-        <p class="reveal" style="--d:.2s">在教室裡試過、孩子們玩得開心，才放上來跟大家分享。</p>
-      </div>
-      <div id="toolsList"></div>
-    </div>
-  </section>
-
-  <!-- 國中數學專區入口 -->
-  <section class="sec" id="junior" aria-label="國中數學專區">
-    <div class="wrap">
-      <div class="j-teaser reveal">
-        <div>
-          <span class="kicker">國中數學專區・每日三題</span>
-          <h3 id="jtTitle">每天學一點，會考不慌</h3>
-          <p>國一、國二、國三每天各一題，還有重點筆記和一分鐘觀念影片。</p>
-          <ul class="jt-list" id="jtList"></ul>
-        </div>
-        <div class="jt-actions">
-          <a class="btn" href="junior.html#daily">看每日三題 <span class="arr">→</span></a>
-          <a class="btn light" href="notes.html">重點筆記・可列印 <span class="arr">→</span></a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- 今日一題 -->
-  <section class="daily sec lattice" id="daily">
-    <div class="wrap">
-      <div class="sec-head">
-        <div class="tag reveal">今日一題</div>
-        <h2 class="reveal" style="--d:.1s">先來暖個身？</h2>
-        <p class="reveal" style="--d:.2s">這是數學練習場的小試玩，答對了鳳梨會跳起來喔。</p>
-      </div>
-      <div class="daily-grid">
-        <div class="q-card reveal" style="--d:.1s">
-          <svg class="mini" id="miniMascot" aria-hidden="true" viewBox="0 0 200 260"><use href="#pine"/></svg>
-          <form class="q" id="qForm" autocomplete="off">
-            <span id="qText">7 × 8</span><span>=</span>
-            <input id="qInput" type="number" inputmode="numeric" placeholder="?" aria-label="輸入答案">
-          </form>
-          <div class="q-msg" id="qMsg" role="status">輸入答案後按 Enter</div>
-          <button class="text-btn" id="qNext" type="button">換一題</button>
-        </div>
-        <div class="side-card reveal" style="--d:.2s">
-          <h3>數學練習場</h3>
-          <p>限時 200 秒的心算挑戰，適合在安親班當暖身或獎勵活動，老師也能在後台看練習紀錄。</p>
-          <ul><li>加減乘除</li><li>200 秒</li><li>老師後台</li></ul>
-          <a class="btn light" href="practice.html">進入練習場 <span class="arr">→</span></a>
-        </div>
+      <div>
+        <h2>成績不是絕對，過程大於結果</h2>
+        <div id="aboutText" style="margin-top:20px"></div>
+        <ol class="steps" id="steps"></ol>
+        <button class="text-btn" type="button" id="stepsMore">從小時候開始看</button>
       </div>
     </div>
   </section>
 
   <!-- 找到我 -->
-  <section class="sec" id="follow">
+  <section class="sec" id="contact" style="padding-bottom:var(--gap)">
     <div class="wrap">
-      <div class="sec-head">
-        <div class="tag reveal"><svg viewBox="0 0 200 260" aria-hidden="true"><use href="#pine"/></svg>找到我</div>
-        <h2 class="reveal" style="--d:.1s">在這些地方，<em>繼續聊數學</em></h2>
-        <p class="reveal" style="--d:.2s">有教學上的問題、想看的主題，或合作邀約，都歡迎私訊。</p>
-      </div>
-      <div class="follow-grid" id="followGrid"></div>
+      <div class="sec-head"><h2>有問題，直接來問我</h2><p>題目卡住可以拍照丟進 LINE 群，教學上的事情在 Threads 留言最快。</p></div>
+      <div class="links" id="links"></div>
     </div>
   </section>
 
 </main>
 
 <footer>
-  <div class="wrap">
-    <div class="foot-top">
-      <div>
-        <p class="big reveal">每個孩子都能學會數學，<br>只是需要<em>對的講法</em>。</p>
-        <nav class="foot-links" aria-label="頁尾選單">
-          <a href="index.html#about">關於我</a><a href="index.html#milestones">里程碑</a><a href="index.html#notes">教學筆記</a><a href="junior.html">國中數學專區</a><a href="notes.html">重點筆記</a><a href="index.html#album">相簿</a><a href="index.html#tools">教學工具</a><a href="competitions.html">帶學生征戰比賽</a><a href="https://it-s-my-turn-to-be-teacher.web.app/" target="_blank" rel="noopener">鳳梨數學練功坊</a><a href="practice.html">數學練習場</a><a href="index.html#follow">找到我</a>
-        </nav>
-      </div>
-      <svg class="foot-mascot" aria-hidden="true" viewBox="0 0 200 260"><use href="#pine"/></svg>
+  <div class="wrap foot">
+    <div>
+      <p class="big">每個孩子都能學會數學，<br>只是需要對的講法。</p>
+      <nav aria-label="頁尾選單">
+        <a href="resources.html">資源專區</a><a href="junior.html">國中數學</a><a href="notes.html">列印重點筆記</a><a href="articles.html">教學筆記</a><a href="competitions.html">比賽紀錄</a><a href="practice.html">數學練習場</a><a href="https://it-s-my-turn-to-be-teacher.web.app/" target="_blank" rel="noopener">鳳梨數學練功房</a><a href="index.html#contact">找到我</a>
+      </nav>
+      <small>© <span id="year">2026</span> 鳳梨老師的數學小教室</small>
     </div>
-    <div class="foot-bot">
-      <span>© <span id="year"></span> <span id="footBrand">鳳梨老師的數學小教室</span></span>
-      <button class="to-top" type="button" id="toTop">回到頂端 ↑</button>
-    </div>
+    <img src="assets/photos/2026/logo-drawing.webp" width="223" height="420" alt="孩子用蠟筆畫的鳳梨老師" loading="lazy">
   </div>
 </footer>
 
-<dialog class="reader" id="reader" aria-labelledby="rTitle">
-  <div class="reader-in">
-    <div class="reader-bar" id="rBar">
-      <div class="reader-nav">
-        <button class="icon-btn" id="rPrev" type="button" aria-label="上一篇"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M15 18l-6-6 6-6"/></svg></button>
-        <button class="icon-btn" id="rNext" type="button" aria-label="下一篇"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M9 18l6-6-6-6"/></svg></button>
-      </div>
-      <button class="icon-btn" id="rClose" type="button" aria-label="關閉"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
-    </div>
-    <div class="reader-body" id="rBody">
-      <img class="reader-art" id="rArt" alt="" hidden>
-      <div class="k" id="rMeta"></div>
-      <h3 id="rTitle"></h3>
-      <div class="text" id="rText"></div>
-      <p class="img-note" id="rImg" hidden></p>
-      <div class="reader-tags" id="rTags"></div>
-    </div>
-    <div class="reader-foot">
-      <a class="btn yellow" id="rOrig" target="_blank" rel="noopener">到 Threads 看更多 <span class="arr">↗</span></a>
-      <button class="text-btn" id="rShare" type="button">複製這篇的連結</button>
-    </div>
-  </div>
-</dialog>
-
-<script src="data/site.js?v=2026.12.03-1"></script>
-<script src="assets/common.js?v=2026.12.03-1"></script>
-<script src="data/articles.js?v=2026.12.03-1"></script>
-<script src="data/daily.js?v=2026.12.03-1"></script>
+<script src="data/site.js?v=2026.12.31-1"></script>
+<script src="data/resources.js?v=2026.12.31-1"></script>
+<script src="data/yearbook.js?v=2026.12.31-1"></script>
+<script src="assets/common.js?v=2026.12.31-1"></script>
 <script>
 (function(){
-  const SITE = window.SITE || {};
-  const CATS = SITE.categories || [];
-  const PAGE = 10;
-  const SLIDE_MS = 5000;
-  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const $ = id => document.getElementById(id);
-  const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-  const catById = Object.fromEntries(CATS.map(c => [c.id, c]));
-  const fmtDate = d => d ? d.replace(/-/g, '.') : '';
-  const pineUse = '<svg viewBox="0 0 200 260" aria-hidden="true"><use href="#pine"/></svg>';
+  /* 舊網址：文章和主題搬到 articles.html 了 */
+  const h0 = location.hash;
+  if (/^#(post|tag)=/.test(h0)){ location.replace('articles.html' + h0); return; }
+  if (h0 === '#notes'){ location.replace('articles.html'); return; }
 
-  const articles = (window.ARTICLES || []).map((a, i) => {
-    const text = String(a.text || '').trim();
-    const firstLine = text.split('\n').find(l => l.trim()) || '（無標題）';
-    const title = (a.title || firstLine).trim();
-    const body = a.title ? text : text.slice(text.indexOf(firstLine) + firstLine.length).trim();
-    return {
-      ...a, text, body: body || text,
-      id: String(a.id || 'a' + i),
-      title: title.length > 48 ? title.slice(0, 48) + '…' : title,
-      tags: (a.tags || []).filter(t => catById[t]),
-      date: a.date || ''
-    };
-  });
-  const byId = Object.fromEntries(articles.map(a => [a.id, a]));
-  const colorOf = a => (catById[a.tags[0]] || {}).color || 'yellow';
-  const countFor = tag => tag === 'all' ? articles.length : articles.filter(a => a.tags.includes(tag)).length;
-  const dot = c => `<span class="dot" data-c="${c || 'yellow'}"></span>`;
+  const SITE = window.SITE || {}, RES = window.RESOURCES || [], YB = window.YEARBOOK;
+  const $ = id => document.getElementById(id), { esc, ext, reduce } = PM;
 
-  /* ---------- 文字內容 ---------- */
-  if (SITE.brand){
-    $('navBrand').textContent = $('footBrand').textContent = SITE.brand;
-    document.title = SITE.brand;
+  /* ---------- 改考卷 ---------- */
+  const WHY = {
+    1: '6 × 7 = 42，要進 4。這裡只進了 2，所以少了 20。',
+    3: '分母不一樣，不能分子加分子、分母加分母。先通分：3/6 + 2/6 = 5/6。',
+    5: '沒有括號，平方只管 3：先算 3² = 9，再加負號。寫成 (−3)² 才會是 9。'
+  };
+  const OK = { 2: '1 公斤是 1000 公克，3.5 公斤就是 3500 公克。這題寫對了。', 4: '兩邊都乘 10，變成 450 ÷ 9 = 50。這題寫對了。', 6: '0.25 是 25/100，約分後是 1/4。這題寫對了。' };
+  const qs = [...document.querySelectorAll('.q')], wrong = qs.filter(b => b.dataset.wrong === '1');
+  const msg = $('examMsg');
+  function finish(gave){
+    qs.forEach(b => { b.classList.add(b.dataset.wrong === '1' ? 'hit' : 'ok'); b.setAttribute('aria-disabled', 'true'); });
+    $('score').textContent = '50';
+    $('examGive').hidden = true; $('examEnd').hidden = false;
+    msg.textContent = gave ? '第 1、3、5 題寫錯了，紅字是正確答案。這三題是孩子很常掉進去的陷阱。' : `${msg.textContent} 三題都抓到了，你可以來當小老師了！`;
   }
-  const lines = SITE.headline || [];
-  $('headline').innerHTML = lines.map((l, i) => {
-    const txt = i === lines.length - 1
-      ? `<span class="mark">${esc(l)}<svg viewBox="0 0 100 10" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M2 6C20 2 40 9 60 5S90 3 98 6"/></svg></span>`
-      : esc(l);
-    return `<span class="ln" style="--d:${.15 + i * .12}s">${txt}</span>`;
-  }).join('');
-  $('tagline').textContent = SITE.tagline || '';
-  if (SITE.greeting) $('greeting').textContent = SITE.greeting;
-  if (SITE.aboutTitle && SITE.aboutTitle.length){
-    const t = SITE.aboutTitle;
-    $('aboutTitle').innerHTML = t.map((l, i) => i === t.length - 1 && t.length > 1 ? `<em>${esc(l)}</em>` : esc(l)).join('<br>');
+  $('exam').addEventListener('click', e => {
+    const b = e.target.closest('.q');
+    if (!b || b.getAttribute('aria-disabled') === 'true') return;
+    const n = b.dataset.n;
+    b.setAttribute('aria-disabled', 'true');
+    if (b.dataset.wrong === '1'){
+      b.classList.add('hit');
+      const left = wrong.filter(x => !x.classList.contains('hit')).length;
+      msg.textContent = WHY[n] + (left ? ` 還有 ${left} 題。` : '');
+      if (!left) finish(false);
+    } else { b.classList.add('ok'); msg.textContent = OK[n]; }
+  });
+  $('examGive').addEventListener('click', () => finish(true));
+  $('examAgain').addEventListener('click', () => {
+    qs.forEach(b => { b.classList.remove('hit', 'ok'); b.removeAttribute('aria-disabled'); });
+    $('score').textContent = ''; $('examEnd').hidden = true; $('examGive').hidden = false;
+    msg.textContent = '覺得哪一題寫錯，就點哪一題。';
+    qs[0].focus();
+  });
+
+  /* ---------- 填空題 ---------- */
+  function find(){
+    const who = $('fWho').value, types = $('fWant').value.split(',');
+    const grade = r => who === '老師' ? r.grades.includes('國小') : r.grades.includes(who);
+    const sort = l => l.sort((a, b) => (b.pick ? 1 : 0) - (a.pick ? 1 : 0) || b.date.localeCompare(a.date));
+    let list = sort(RES.filter(r => grade(r) && types.includes(r.type)));
+    const none = !list.length;
+    if (none) list = sort(RES.filter(r => grade(r) && r.type !== 'game'));
+    $('fRows').innerHTML = list.slice(0, 3).map(r => PM.resourceRow(r)).join('');
+    const p = new URLSearchParams();
+    p.set('grade', who === '老師' ? '國小' : who);
+    if (!none && types.length === 1) p.set('type', types[0]);
+    $('fFoot').innerHTML = none
+      ? `${esc(who)}的這一類我還沒做，先看看其他可以用的。<a href="resources.html?${p}">看${esc(who)}全部的資源</a>`
+      : `<a href="resources.html?${p}">${types.length === 1 && list.length > 3 ? `這一類還有 ${list.length - 3} 個，全部打開看` : '到資源專區看更多'}</a>`;
   }
-  $('aboutText').innerHTML = (SITE.about || []).map((p, i) => `<p class="reveal" style="--d:${i * .08}s">${esc(p)}</p>`).join('');
-  $('sign').textContent = '— ' + (SITE.teacherName || '鳳梨老師');
-  $('facts').innerHTML = (SITE.facts || []).map(f => `<div class="fact"><dt>${esc(f.label)}</dt><dd>${esc(f.value)}</dd></div>`).join('');
-  if (SITE.avatar) $('portrait').innerHTML = `<img src="${esc(SITE.avatar)}" alt="${esc(SITE.teacherName || '')}">`;
-  $('year').textContent = new Date().getFullYear();
+  $('fWho').addEventListener('change', find); $('fWant').addEventListener('change', find); find();
 
-  /* ---------- 三把鑰匙 ---------- */
-  const KEY_ICONS = [
-    // 創意：燈泡
-    '<svg viewBox="0 0 48 48" fill="none" stroke="#3A2E1F" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 31c-3-3-5-6-5-11a12 12 0 0 1 24 0c0 5-2 8-5 11v5H17z" fill="#FFF9EC"/><path d="M18 42h12M24 5V3M9 11L7 9M39 11l2-2M6 22H4M44 22h-2"/></svg>',
-    // 聯想：串起來的泡泡
-    '<svg viewBox="0 0 48 48" fill="none" stroke="#3A2E1F" stroke-width="3.2" stroke-linecap="round"><path d="M18 14h12M15 20l5 8M33 20l-5 8"/><circle cx="12" cy="14" r="7" fill="#FFF9EC"/><circle cx="36" cy="14" r="7" fill="#FFF9EC"/><circle cx="24" cy="35" r="8" fill="#FFF9EC"/></svg>',
-    // 邏輯：拼圖
-    '<svg viewBox="0 0 48 48" fill="none" stroke="#3A2E1F" stroke-width="3.2" stroke-linejoin="round"><path d="M8 14h10a5 5 0 1 1 10 0h10v10a5 5 0 1 0 0 10v8H28a5 5 0 1 0-10 0H8V32a5 5 0 1 1 0-10z" fill="#FFF9EC"/></svg>'
-  ];
-  $('keysGrid').innerHTML = (SITE.pillars || []).map((p, i) => `
-    <button class="key reveal" style="--d:${i * .12}s" type="button" data-tag="${esc(p.tag)}">
-      <span class="blob">${KEY_ICONS[i % 3]}</span>
-      <span class="k">${esc(p.key || '')}</span>
-      <h3>${esc(p.title)}</h3>
-      <p>${esc(p.text)}</p>
-      <span class="go">看相關筆記 <span class="c">${countFor(p.tag)} 篇</span><span class="arr">→</span></span>
-    </button>`).join('');
-  $('keysGrid').addEventListener('click', e => {
-    const b = e.target.closest('.key');
-    if (!b) return;
-    setTag(b.dataset.tag);
-    $('notes').scrollIntoView({ behavior: reduce ? 'auto' : 'smooth' });
-  });
+  /* ---------- 聯絡簿 ---------- */
+  $('updates').innerHTML = (SITE.updates || []).slice(0, 7).map(u => `<tr><td>${esc(u.date)}</td><td><a href="${esc(u.href)}"${ext(u.href)}>${esc(u.text)}</a></td><td aria-label="已完成">✓</td></tr>`).join('');
 
-  /* ---------- 教學工具 ---------- */
-  // 考卷插圖：紅筆圈出錯誤、打勾
-  const PAPER_ART = `<svg class="paper-art" viewBox="0 0 320 260" aria-hidden="true">
-    <rect x="58" y="22" width="190" height="226" rx="14" fill="#FFF9EC" stroke="#3A2E1F" stroke-width="5" transform="rotate(-4 153 135)"/>
-    <g transform="rotate(-4 153 135)" stroke="#3A2E1F" stroke-width="4" stroke-linecap="round" fill="none">
-      <path d="M84 56h90"/><path d="M84 92h60M160 92h40"/><path d="M84 132h70M170 132h30"/><path d="M84 172h50M150 172h50"/><path d="M84 210h80"/>
-      <path d="M206 84l8 9 16-18" stroke="#E5533D" stroke-width="6"/>
-      <ellipse cx="185" cy="132" rx="26" ry="15" stroke="#E5533D" stroke-width="5"/>
-      <path d="M206 164l8 9 16-18" stroke="#E5533D" stroke-width="6"/>
-    </g>
-    <g transform="rotate(32 262 130)">
-      <rect x="250" y="40" width="24" height="150" rx="8" fill="#FF8E6E" stroke="#3A2E1F" stroke-width="5"/>
-      <path d="M250 190l12 30 12-30z" fill="#FFF9EC" stroke="#3A2E1F" stroke-width="5" stroke-linejoin="round"/>
-      <path d="M258 210l4 10 4-10z" fill="#E5533D"/>
-      <rect x="250" y="40" width="24" height="22" rx="6" fill="#3A2E1F"/>
-    </g>
-    <circle cx="70" cy="214" r="34" fill="#FFC83D" stroke="#3A2E1F" stroke-width="5"/>
-    <path d="M54 214l11 11 21-22" fill="none" stroke="#3A2E1F" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
-  </svg>`;
-  $('toolsList').innerHTML = (SITE.tools || []).map((t, i) => `
-    <article class="tool reveal" style="--d:${i * .1}s">
-      <div class="tool-art">${PAPER_ART}</div>
-      <div class="tool-body">
-        ${t.badge ? `<span class="tool-badge">${esc(t.badge)}</span>` : ''}
-        <h3>${esc(t.name)}</h3>
-        <p class="tool-sub">${esc(t.subtitle || '')}</p>
-        <p>${esc(t.text || '')}</p>
-        ${(t.steps || []).length ? `<ol class="tool-steps">${t.steps.map(s => `<li>${esc(s)}</li>`).join('')}</ol>` : ''}
-        ${(t.chips || []).length ? `<ul class="tool-chips">${t.chips.map(c => `<li>${esc(c)}</li>`).join('')}</ul>` : ''}
-        <div class="tool-actions">
-          <a class="btn yellow" href="${esc(t.url)}" target="_blank" rel="noopener">${esc(t.cta || '前往網站')} <span class="arr">→</span></a>
-          ${t.post && articles.some(a => a.id === t.post) ? `<button class="text-btn" type="button" data-post="${esc(t.post)}">看介紹文</button>` : ''}
-        </div>
-      </div>
-    </article>`).join('');
-  $('toolsList').addEventListener('click', e => {
-    const b = e.target.closest('[data-post]');
-    if (b) openArticle(b.dataset.post);
-  });
+  /* ---------- 抽一題 ---------- */
+  const body = $('pzBody'), shuffle = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--){ const j = Math.random() * (i + 1) | 0; [a[i], a[j]] = [a[j], a[i]]; } return a; };
+  const say = (t, good) => { const m = $('pzMsg'); m.textContent = t; m.classList.toggle('good', !!good); };
+  const GAMES = {
+    ab(){
+      const ans = shuffle('0123456789').slice(0, 4).join('');
+      let n = 0;
+      body.innerHTML = `<h3>幾A幾B</h3><p class="rule">我想了四個不重複的數字。數字和位置都對是 A，數字對、位置不對是 B。猜到 4A 就贏了。</p>
+        <form class="pz-row" id="abF"><label class="sr" for="abI">輸入四個不重複的數字</label><input class="guess" id="abI" inputmode="numeric" maxlength="4" autocomplete="off" placeholder="1234"><button class="btn">猜</button><button class="text-btn" type="button" id="abG">看答案</button></form>
+        <p class="pz-msg" id="pzMsg" aria-live="polite">一開始隨便猜就好，重點是看懂回覆。</p><ol class="guesses" id="abL"></ol>`;
+      $('abF').onsubmit = e => {
+        e.preventDefault();
+        const v = $('abI').value.trim();
+        if (!/^\d{4}$/.test(v) || new Set(v).size < 4) return say('要填四個不一樣的數字，例如 0572。');
+        n++;
+        const a = [...v].filter((c, i) => c === ans[i]).length, b = [...v].filter(c => ans.includes(c)).length - a;
+        $('abL').insertAdjacentHTML('beforeend', `<li>${v}<b>${a}A${b}B</b></li>`);
+        $('abI').value = ''; $('abI').focus();
+        if (a === 4){ say(`猜中了，答案就是 ${ans}，一共猜了 ${n} 次。${n <= 7 ? '很會推理！' : '再玩一次，試試看七次以內。'}`, true); $('abF').querySelector('.btn').disabled = $('abI').disabled = true; }
+        else say(a + b === 0 ? '0A0B 是好消息：這四個數字全部可以刪掉。' : `${a}A${b}B，有 ${a + b} 個數字是對的。`);
+      };
+      $('abG').onclick = () => { say(`答案是 ${ans}。按左邊的「幾A幾B」可以換一題。`); $('abF').querySelector('.btn').disabled = $('abI').disabled = true; };
+    },
+    p24(){
+      const HANDS = [[4,2,4,8],[3,3,8,8],[1,5,5,5],[6,6,2,3],[7,3,2,6],[9,5,3,1],[4,7,8,8],[2,3,5,9]].filter(h => solve(h));
+      const first = !GAMES.p24.seen; GAMES.p24.seen = true;
+      const hand = first ? [4,2,4,8] : HANDS[Math.random() * HANDS.length | 0];
+      let cards, pick, op, hist;
+      body.innerHTML = `<h3>24 點</h3><p class="rule">四個數字都要用到，每個只能用一次，用加減乘除算出 24。先點一個數字、再點符號、再點另一個數字。</p>
+        <div class="tiles" id="pN"></div><div class="tiles" id="pO" style="margin-top:14px"></div>
+        <p class="pz-msg" id="pzMsg" aria-live="polite"></p>
+        <div class="pz-row"><button class="btn o" type="button" id="pU">退一步</button><button class="btn o" type="button" id="pR">換四張牌</button><button class="text-btn" type="button" id="pH">看解法</button></div>`;
+      const OPS = ['+', '−', '×', '÷'];
+      $('pO').innerHTML = OPS.map(o => `<button type="button" class="tile op" data-o="${o}" aria-label="${{'+':'加','−':'減','×':'乘','÷':'除'}[o]}">${o}</button>`).join('');
+      const reset = () => { cards = hand.map(n => ({ n, d: 1 })); pick = -1; op = ''; hist = []; paint(); };
+      const f = c => c.d === 1 ? `${c.n}` : `${c.n}/${c.d}`;
+      function paint(){
+        $('pN').innerHTML = cards.map((c, i) => `<button type="button" class="tile" data-i="${i}" aria-pressed="${i === pick}">${f(c)}</button>`).join('');
+        [...$('pO').children].forEach(b => { b.disabled = pick < 0; b.setAttribute('aria-pressed', b.dataset.o === op); });
+        $('pU').disabled = !hist.length;
+      }
+      const gcd = (a, b) => b ? gcd(b, a % b) : Math.abs(a);
+      function calc(a, b, o){
+        let n, d;
+        if (o === '+'){ n = a.n * b.d + b.n * a.d; d = a.d * b.d; }
+        if (o === '−'){ n = a.n * b.d - b.n * a.d; d = a.d * b.d; }
+        if (o === '×'){ n = a.n * b.n; d = a.d * b.d; }
+        if (o === '÷'){ if (!b.n) return null; n = a.n * b.d; d = a.d * b.n; }
+        const g = gcd(n, d) || 1; n /= g; d /= g; if (d < 0){ n = -n; d = -d; }
+        return { n, d };
+      }
+      $('pN').onclick = e => {
+        const b = e.target.closest('[data-i]'); if (!b) return;
+        const i = +b.dataset.i;
+        if (pick >= 0 && op && i !== pick){
+          const r = calc(cards[pick], cards[i], op);
+          if (!r) return say('不能除以 0。');
+          hist.push(cards); say(`${f(cards[pick])} ${op} ${f(cards[i])} = ${f(r)}`);
+          cards = cards.map((c, k) => k === pick ? r : c).filter((_, k) => k !== i);
+          pick = cards.length > 1 ? cards.indexOf(r) : -1; op = ''; paint();
+          if (cards.length === 1) r.n === 24 && r.d === 1 ? say('剛好 24，漂亮！換四張牌再來。', true) : say(`最後是 ${f(r)}，還差一點。按「退一步」換個方法。`);
+          const el = $('pN').querySelector('[aria-pressed="true"]') || $('pN').firstChild; el && el.focus({ preventScroll: true });
+        } else { pick = i === pick ? -1 : i; op = ''; paint(); $('pN').children[i].focus({ preventScroll: true }); }
+      };
+      $('pO').onclick = e => { const b = e.target.closest('[data-o]'); if (b){ op = b.dataset.o; paint(); } };
+      $('pU').onclick = () => { cards = hist.pop(); pick = -1; op = ''; paint(); say('退回上一步了。'); };
+      $('pR').onclick = () => GAMES.p24();
+      $('pH').onclick = () => say(`${solve(hand)} = 24`);
+      reset(); say('先點一個數字。');
+      // 暴力搜尋一組解，用來出題和看解法
+      function solve(h){
+        const go = l => {
+          if (l.length === 1) return Math.abs(l[0].v - 24) < 1e-9 ? l[0].s : null;
+          for (let i = 0; i < l.length; i++) for (let j = 0; j < l.length; j++) if (i !== j){
+            const a = l[i], b = l[j], rest = l.filter((_, k) => k !== i && k !== j);
+            for (const [v, o] of [[a.v + b.v, '+'], [a.v - b.v, '−'], [a.v * b.v, '×'], [b.v ? a.v / b.v : NaN, '÷']]){
+              if (isNaN(v)) continue;
+              const r = go([...rest, { v, s: rest.length ? `(${a.s} ${o} ${b.s})` : `${a.s} ${o} ${b.s}` }]);
+              if (r) return r;
+            }
+          }
+          return null;
+        };
+        return go(h.map(v => ({ v, s: String(v) })));
+      }
+    },
+    e8(){
+      const on = Array(7).fill(false);
+      body.innerHTML = `<h3>8 個 8</h3><p class="rule">在 8 個 8 中間放加號，讓整條算式等於 1000。點兩個 8 中間的小點就能放上加號，再點一次拿掉。</p>
+        <div class="eights" id="e8"></div><p class="pz-msg" id="pzMsg" aria-live="polite">提示：先想想看，哪個數字最接近 1000？</p>
+        <div class="pz-row"><button class="btn o" type="button" id="eC">全部擦掉</button><button class="text-btn" type="button" id="eG">看答案</button></div>`;
+      function paint(focus){
+        let s = '8'; on.forEach(x => s += (x ? '+' : '') + '8');
+        const sum = s.split('+').reduce((a, b) => a + +b, 0);
+        $('e8').innerHTML = '8' + on.map((x, i) => `<button type="button" class="${x ? 'on' : ''}" data-i="${i}" aria-pressed="${x}" aria-label="第 ${i + 1} 和第 ${i + 2} 個 8 中間的加號">${x ? '+' : '·'}</button>8`).join('') + `<span class="sum num">= ${sum.toLocaleString('en-US')}</span>`;
+        if (focus !== undefined) $('e8').querySelector(`[data-i="${focus}"]`).focus({ preventScroll: true });
+        if (sum === 1000) say('888 + 88 + 8 + 8 + 8 = 1000，換個順序也可以。找到了！', true);
+        else if (focus !== undefined) say(sum > 1000 ? `現在是 ${sum.toLocaleString('en-US')}，太大了，多切幾段。` : `現在是 ${sum}，還差 ${1000 - sum}。`);
+      }
+      $('e8').onclick = e => { const b = e.target.closest('[data-i]'); if (b){ on[b.dataset.i] = !on[b.dataset.i]; paint(+b.dataset.i); } };
+      $('eC').onclick = () => { on.fill(false); paint(0); };
+      $('eG').onclick = () => { on.splice(0, 7, false, false, true, false, true, true, true); paint(); };
+      paint();
+    },
+    sen(){
+      const S = ['每一朵凋零的花，都曾認真地擁抱過盛夏。', '我們相遇，是在彼此眼中看見最好的未來。', '在忙碌的縫隙中，為自己留一片安靜的窗。'];
+      const W = [['每一朵', '凋零的', '花，', '都曾', '認真地', '擁抱過', '盛夏。'], ['我們', '相遇，', '是在', '彼此', '眼中', '看見', '最好的', '未來。'], ['在', '忙碌的', '縫隙中，', '為自己', '留一片', '安靜的', '窗。']];
+      GAMES.sen.k = ((GAMES.sen.k ?? -1) + 1) % S.length;
+      const k = GAMES.sen.k;
+      let mix; do mix = shuffle(W[k]); while (mix.join('') === S[k]);
+      let got = [];
+      body.innerHTML = `<h3>重組句子</h3><p class="rule">在教室裡，我會把一句話拆成一個一個字，讓孩子排回來。這裡先幫你把字連成詞。</p>
+        <div class="slot" id="sS"></div><div class="tiles" id="sW"></div><p class="pz-msg" id="pzMsg" aria-live="polite"></p>
+        <div class="pz-row"><button class="btn o" type="button" id="sN">換一句</button><button class="text-btn" type="button" id="sG">看答案</button></div>`;
+      function paint(){
+        $('sS').innerHTML = got.map((i, p) => `<button type="button" class="tile w" data-p="${p}" aria-label="拿掉「${mix[i]}」">${mix[i]}</button>`).join('');
+        $('sW').innerHTML = mix.map((w, i) => `<button type="button" class="tile w" data-i="${i}"${got.includes(i) ? ' disabled' : ''}>${w}</button>`).join('');
+        if (got.length === mix.length) got.map(i => mix[i]).join('') === S[k] ? say('排好了，就是這一句。', true) : say('順序還不太對，點上面的詞可以拿下來重排。');
+      }
+      $('sW').onclick = e => { const b = e.target.closest('[data-i]'); if (b && !b.disabled){ got.push(+b.dataset.i); say(''); paint(); const n = $('sW').querySelector('button:not(:disabled)'); if (n) n.focus({ preventScroll: true }); } };
+      $('sS').onclick = e => { const b = e.target.closest('[data-p]'); if (b){ got.splice(+b.dataset.p, 1); say(''); paint(); } };
+      $('sN').onclick = () => GAMES.sen();
+      $('sG').onclick = () => say(S[k]);
+      paint();
+    }
+  };
+  const tabs = [...$('pzTabs').querySelectorAll('[role="tab"]')];
+  let curG = '';
+  function play(g){
+    curG = g;
+    tabs.forEach(t => { const on = t.dataset.g === g; t.setAttribute('aria-selected', on); t.tabIndex = on ? 0 : -1; });
+    body.setAttribute('aria-labelledby', 't-' + g);
+    GAMES[g]();
+  }
+  const arrows = (list, go) => e => {
+    const d = { ArrowRight: 1, ArrowDown: 1, ArrowLeft: -1, ArrowUp: -1 }[e.key]; if (!d) return;
+    const i = list.indexOf(document.activeElement); if (i < 0) return;
+    e.preventDefault(); const n = list[(i + d + list.length) % list.length]; go(n); n.focus();
+  };
+  $('pzTabs').addEventListener('click', e => { const b = e.target.closest('[data-g]'); if (b) play(b.dataset.g); });
+  $('pzTabs').addEventListener('keydown', arrows(tabs, t => play(t.dataset.g)));
+  $('pzDraw').addEventListener('click', () => { play(shuffle(Object.keys(GAMES).filter(g => g !== curG))[0]); if (innerWidth < 800) body.scrollIntoView({ block: 'start', behavior: reduce ? 'auto' : 'smooth' }); });
+  play('e8');
 
-  /* ---------- 國中數學專區入口：顯示最新一回的每日三題 ---------- */
-  const lastDaily = (window.DAILY || []).find(d => (d.concepts || []).length);
-  if (lastDaily){
-    const [, m, d] = lastDaily.date.split('-').map(Number);
-    const exam = (SITE.junior || {}).exam;
-    const left = exam ? Math.round((new Date(exam.date + 'T00:00:00') - new Date(lastDaily.date + 'T00:00:00')) / 86400000) : lastDaily.countdown;
-    $('jtTitle').textContent = `${m}/${d} 的每日三題${left > 0 ? `・會考倒數 ${left} 天` : ''}`;
-    $('jtList').innerHTML = lastDaily.concepts.slice(0, 3).map((c, i) =>
-      `<li><span class="g" data-c="${['yellow', 'sky', 'leaf'][i]}">${['國一', '國二', '國三'][i]}</span>${esc(c)}</li>`).join('');
-  } else $('jtList').hidden = true;
+  /* ---------- 2026 作業簿 ---------- */
+  const spread = $('ybSpread'), M = YB.months, src = k => YB.dir + k + '.webp';
+  const left = m => `<div class="pg l"><div class="mo">${m.m}<small>月</small></div>${m.quotes.map(q => `<blockquote>${esc(q.t)}${q.date ? `<cite>${esc(q.date)}</cite>` : ''}</blockquote>`).join('')}${m.post ? `<a class="more" href="articles.html#post=${m.post}">讀這一篇</a>` : ''}</div>`;
+  const right = m => `<div class="pg r"><div class="shots-g" data-n="${m.photos.length}">${m.photos.map(([k, c], i) => `<button type="button" data-i="${i}" aria-label="放大：${esc(c)}"><img src="${src(k)}" alt="${esc(c)}" loading="lazy"></button>`).join('')}</div></div>`;
+  $('ybTabs').innerHTML = M.map((m, i) => `<button type="button" role="tab" data-i="${i}">${m.m} 月</button>`).join('');
+  const yt = [...$('ybTabs').children];
+  let at = -1, busy = false;
+  function paintYb(){
+    yt.forEach((t, i) => { t.setAttribute('aria-selected', i === at); t.tabIndex = i === at ? 0 : -1; });
+    const box = $('ybTabs'), t = yt[at];
+    box.scrollTo({ left: t.offsetLeft - box.offsetLeft - box.clientWidth / 2 + 30, behavior: reduce ? 'auto' : 'smooth' });
+    $('ybNo').textContent = `第 ${at + 1} 頁，共 ${M.length} 頁`;
+    $('ybPrev').disabled = at === 0; $('ybNext').disabled = at === M.length - 1;
+  }
+  function turn(i){
+    if (busy || i === at || !M[i]) return;
+    const from = M[at], to = M[i], fwd = i > at;
+    const settle = () => { spread.innerHTML = left(to) + right(to); busy = false; };
+    const animate = from && !reduce && innerWidth > 800;
+    at = i; paintYb();
+    if (!animate) return settle();
+    busy = true;
+    // 往後翻：右頁掀起來蓋到左邊；往前翻則相反
+    const [a, b] = fwd ? [from, to] : [to, from];
+    spread.innerHTML = left(a) + right(b) + `<div class="leaf ${fwd ? 'next' : 'prev'}" aria-hidden="true">${right(a)}${left(b)}</div>`;
+    spread.querySelector('.leaf').addEventListener('animationend', settle, { once: true });
+    setTimeout(() => busy && settle(), 1200);
+  }
+  $('ybTabs').addEventListener('click', e => { const b = e.target.closest('[data-i]'); if (b) turn(+b.dataset.i); });
+  $('ybTabs').addEventListener('keydown', arrows(yt, t => turn(+t.dataset.i)));
+  $('ybPrev').onclick = () => turn(at - 1); $('ybNext').onclick = () => turn(at + 1);
+  spread.addEventListener('click', e => { const b = e.target.closest('[data-i]'); if (b && !busy) PM.openLightbox(M[at].photos.map(([k, c]) => ({ src: src(k), caption: c })), +b.dataset.i); });
+  let tx = null;
+  spread.addEventListener('touchstart', e => { tx = [e.touches[0].clientX, e.touches[0].clientY]; }, { passive: true });
+  spread.addEventListener('touchend', e => { if (!tx) return; const dx = e.changedTouches[0].clientX - tx[0], dy = e.changedTouches[0].clientY - tx[1]; tx = null; if (Math.abs(dx) > 60 && Math.abs(dx) > Math.abs(dy) * 1.8) turn(at + (dx < 0 ? 1 : -1)); });
+  turn(0);
+
+  /* ---------- 關於我 ---------- */
+  $('aboutText').innerHTML = (SITE.about || []).map(p => `<p>${esc(p)}</p>`).join('');
+  const drawings = [['0505', '孩子用蠟筆畫的鳳梨老師'], ['0303', '便利貼上的鳳梨老師'], ['0605', '課本空白處的鳳梨人']].map(([k, c]) => ({ src: src(k), caption: c }));
+  $('kids').onclick = e => { const b = e.target.closest('[data-i]'); if (b) PM.openLightbox(drawings, +b.dataset.i); };
+  const ms = SITE.milestones || [], SHOW = 6;
+  const step = m => `<li><span class="d">${esc(m.date)}</span><div><b>${esc(m.title)}</b><p>${esc(m.text)}</p></div></li>`;
+  $('steps').innerHTML = ms.slice(-SHOW).map(step).join('');
+  $('stepsMore').onclick = () => { $('steps').innerHTML = ms.map(step).join(''); $('stepsMore').hidden = true; };
+  if (ms.length <= SHOW) $('stepsMore').hidden = true;
 
   /* ---------- 找到我 ---------- */
-  const LINK_ICONS = {
-    threads:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.7 11.1l-.3-.1c-.2-3.2-1.9-5-4.8-5-1.8 0-3.2.8-4.1 2.1l1.6 1.1c.7-1 1.7-1.2 2.5-1.2 1 0 1.7.3 2.2.9.4.4.6 1 .7 1.8-.8-.1-1.7-.2-2.6-.1-2.6.2-4.3 1.7-4.2 3.8.1 1.1.6 2 1.5 2.6.8.5 1.8.8 2.9.7 1.4-.1 2.5-.6 3.3-1.6.6-.7 1-1.7 1.1-2.9.7.4 1.2.9 1.5 1.6.5 1.1.5 3-1 4.5-1.3 1.3-2.9 1.9-5.3 1.9-2.6 0-4.6-.9-5.9-2.5C5.6 17.6 5 15.5 5 13s.6-4.6 1.8-6.1C8.1 5.3 10.1 4.4 12.7 4.4s4.6.9 6 2.5c.7.8 1.2 1.8 1.5 2.9l1.9-.5c-.4-1.4-1-2.6-1.9-3.6C18.5 3.5 16 2.4 12.7 2.4 9.5 2.4 7 3.5 5.3 5.6 3.8 7.5 3 10 3 13s.8 5.5 2.3 7.4c1.7 2.1 4.2 3.2 7.4 3.2 2.9 0 4.9-.8 6.6-2.5 2.2-2.2 2.1-5 1.4-6.6-.5-1.2-1.5-2.2-2.9-2.9zm-5 4.9c-1.1.1-2.2-.4-2.3-1.4 0-.8.5-1.6 2.4-1.7h.6c.7 0 1.4.1 2 .2-.2 2.5-1.5 2.8-2.7 2.9z"/></svg>',
-    instagram:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/></svg>',
-    youtube:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 8.2c-.2-1.5-1-2.5-2.5-2.7C17.2 5.2 12 5.2 12 5.2s-5.2 0-7.5.3C3 5.7 2.2 6.7 2 8.2 1.8 9.6 1.8 12 1.8 12s0 2.4.2 3.8c.2 1.5 1 2.5 2.5 2.7 2.3.3 7.5.3 7.5.3s5.2 0 7.5-.3c1.5-.2 2.3-1.2 2.5-2.7.2-1.4.2-3.8.2-3.8s0-2.4-.2-3.8zM10 15.1V8.9l5.2 3.1-5.2 3.1z"/></svg>',
-    line:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3C6.5 3 2 6.6 2 11c0 3.9 3.5 7.2 8.3 7.9.3.1.8.2.9.5.1.3.1.7 0 1l-.1.9c0 .3-.2 1 .9.6 1.1-.5 5.9-3.5 8.1-6 1.3-1.5 1.9-3.1 1.9-4.9C22 6.6 17.5 3 12 3zM8.2 13.4h-2c-.3 0-.5-.2-.5-.5V9c0-.3.2-.5.5-.5s.5.2.5.5v3.4h1.5c.3 0 .5.2.5.5s-.2.5-.5.5zm2-.5c0 .3-.2.5-.5.5s-.5-.2-.5-.5V9c0-.3.2-.5.5-.5s.5.2.5.5zm4.7 0c0 .2-.1.4-.3.5h-.2c-.2 0-.3-.1-.4-.2l-2-2.7v2.4c0 .3-.2.5-.5.5s-.5-.2-.5-.5V9c0-.2.1-.4.3-.5h.2c.2 0 .3.1.4.2l2 2.7V9c0-.3.2-.5.5-.5s.5.2.5.5zm3.2-2.5c.3 0 .5.2.5.5s-.2.5-.5.5h-1.5v.9h1.5c.3 0 .5.2.5.5s-.2.5-.5.5h-2c-.3 0-.5-.2-.5-.5V9c0-.3.2-.5.5-.5h2c.3 0 .5.2.5.5s-.2.5-.5.5h-1.5v.9z"/></svg>',
-    facebook:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 8.5V6.8c0-.8.2-1.3 1.4-1.3H17V2.6c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2H8.2v3.2h2.6V22H14v-10.3h2.6l.4-3.2h-3z"/></svg>',
-    email:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>'
-  };
-  const LINK_BG = { threads:'#FFF9EC', instagram:'var(--berry)', youtube:'var(--coral)', line:'var(--leaf-soft)', facebook:'var(--sky)', email:'var(--yellow)' };
-  $('followGrid').innerHTML = (SITE.links || []).filter(l => l.url).map((l, i) => {
-    const href = l.id === 'email' && !/^mailto:/.test(l.url) ? 'mailto:' + l.url : l.url;
-    return `<a class="f-tile reveal" style="--d:${i * .08}s" href="${esc(href)}" target="_blank" rel="noopener">
-      <span class="ic" style="background:${LINK_BG[l.id] || 'var(--yellow)'}">${LINK_ICONS[l.id] || LINK_ICONS.email}</span>
-      <span><span class="nm">${esc(l.label)}</span><span class="hd">${esc(l.handle || '')}${l.note ? '・' + esc(l.note) : ''}</span></span>
-      <span class="arr" aria-hidden="true">↗</span>
-    </a>`;
-  }).join('');
+  $('links').innerHTML = (SITE.links || []).filter(l => l.url).map(l => `<a href="${esc(l.url)}" target="_blank" rel="noopener"><b>${esc(l.label)}</b><span>${esc(l.handle)}</span><span>${esc(l.note)}</span></a>`).join('');
 
-  /* ---------- 鳳梨看板：每則 5 秒，舊的往右滑出、下一則從左邊滑入 ---------- */
-  const board = $('board'), stage = $('stage'), bars = $('bars');
-  // 看板可以放文章（id），也可以放網站裡的其他頁面或外部網站（href + text）
-  const slides = (SITE.featured || []).filter(f => byId[f.id] || f.href);
-  for (let i = slides.length - 1; i > 0; i--){ const j = Math.floor(Math.random() * (i + 1)); [slides[i], slides[j]] = [slides[j], slides[i]]; }
-  if (!slides.length) board.closest('.board').hidden = true;
-  stage.innerHTML = slides.map((f, i) => {
-    const a = byId[f.id];
-    if (!a){
-      const ext = /^https?:/.test(f.href);
-      return `<article class="slide${i === 0 ? ' active' : ''}" data-c="${esc(f.color || 'yellow')}" aria-roledescription="slide" aria-label="${i + 1} / ${slides.length}">
-      <div>
-        <span class="badge">${esc(f.badge || '')}</span>${f.meta ? `<span class="meta">${esc(f.meta)}</span>` : ''}
-        <h3>${esc(f.title || '')}</h3>
-        <p>${esc(f.text || '')}</p>
-        <a class="btn" href="${esc(f.href)}"${ext ? ' target="_blank" rel="noopener"' : ''}>${esc(f.cta || '去看看')} <span class="arr">${ext ? '↗' : '→'}</span></a>
-      </div>
-      <div class="art" aria-hidden="true">${f.image ? `<div class="pic"><img src="${esc(f.image)}" alt=""></div>` : `<div class="disc">${pineUse}</div>`}<span class="no">No.${i + 1}</span></div>
-    </article>`;
-    }
-    const cat = catById[a.tags[0]];
-    return `<article class="slide${i === 0 ? ' active' : ''}" data-c="${colorOf(a)}" aria-roledescription="slide" aria-label="${i + 1} / ${slides.length}">
-      <div>
-        <span class="badge">${esc(f.badge || cat?.name || '')}</span><span class="meta">${f.badge && f.badge !== cat?.name ? esc(cat?.name || '') + '・' : ''}${fmtDate(a.date)}</span>
-        <h3>${esc(f.title || a.title)}</h3>
-        <p>${esc(a.body.replace(/\s+/g, ' '))}</p>
-        <button class="btn" type="button" data-open="${esc(a.id)}">閱讀全文 <span class="arr">→</span></button>
-      </div>
-      <div class="art" aria-hidden="true">${f.image
-        ? `<div class="pic"><img src="${esc(f.image)}" alt=""></div>`
-        : `<div class="disc">${pineUse}</div>`}<span class="no">No.${i + 1}</span></div>
-    </article>`;
-  }).join('');
-  bars.innerHTML = slides.map((f, i) => `<button type="button" role="tab" aria-label="第 ${i + 1} 則" style="--dur:${SLIDE_MS}ms"><i></i></button>`).join('');
-  const slideEls = [...stage.children], barEls = [...bars.children];
-  let cur = 0, busy = false, userPaused = reduce;
-
-  function paintBars(){
-    barEls.forEach((b, i) => {
-      b.classList.toggle('done', i < cur);
-      b.classList.remove('active');
-      b.setAttribute('aria-selected', i === cur);
-    });
-    const b = barEls[cur];
-    if (b){ void b.offsetWidth; b.classList.add('active'); }
-  }
-  // dir = 1：下一則（舊的往右滑出、新的從左邊滑入）；dir = -1：反方向
-  function go(next, dir = 1){
-    if (busy || !slideEls.length) return;
-    next = (next + slideEls.length) % slideEls.length;
-    if (next === cur) return;
-    const from = slideEls[cur], to = slideEls[next];
-    cur = next;
-    paintBars();
-    if (reduce){ from.classList.remove('active'); to.classList.add('active'); return; }
-    busy = true;
-    to.classList.add(dir > 0 ? 'from-left' : 'from-right');
-    void to.offsetWidth;
-    from.classList.add('moving', dir > 0 ? 'leave-right' : 'leave-left');
-    from.classList.remove('active');
-    to.classList.add('moving', 'active');
-    to.classList.remove('from-left', 'from-right');
-    setTimeout(() => {
-      from.classList.remove('moving', 'leave-right', 'leave-left');
-      to.classList.remove('moving');
-      busy = false;
-    }, 780);
-  }
-  bars.addEventListener('animationend', e => { if (e.target.parentElement === barEls[cur]) go(cur + 1, 1); });
-  bars.addEventListener('click', e => { const b = e.target.closest('button'); if (b){ const i = barEls.indexOf(b); go(i, i > cur ? 1 : -1); } });
-  $('bNext').addEventListener('click', () => go(cur + 1, 1));
-  $('bPrev').addEventListener('click', () => go(cur - 1, -1));
-  function setPaused(p){
-    board.classList.toggle('paused', p);
-    $('bPause').setAttribute('aria-label', userPaused ? '繼續輪播' : '暫停輪播');
-    $('bPause').innerHTML = userPaused
-      ? '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 5l12 7-12 7z"/></svg>'
-      : '<svg viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>';
-  }
-  const resume = () => setPaused(userPaused || document.hidden || reader.open);
-  $('bPause').addEventListener('click', () => { userPaused = !userPaused; setPaused(userPaused); });
-  board.addEventListener('mouseenter', () => setPaused(true));
-  board.addEventListener('mouseleave', resume);
-  board.addEventListener('focusin', () => setPaused(true));
-  board.addEventListener('focusout', e => { if (!board.contains(e.relatedTarget)) resume(); });
-  document.addEventListener('visibilitychange', resume);
-  let sx = null;
-  stage.addEventListener('pointerdown', e => { sx = e.clientX; });
-  stage.addEventListener('pointerup', e => {
-    if (sx === null) return;
-    const dx = e.clientX - sx; sx = null;
-    if (Math.abs(dx) > 40) go(dx > 0 ? cur + 1 : cur - 1, dx > 0 ? 1 : -1);
-  });
-  stage.addEventListener('click', e => { const b = e.target.closest('[data-open]'); if (b) openArticle(b.dataset.open); });
-
-  requestAnimationFrame(() => $('hero').classList.add('in'));
-
-  /* ---------- 里程碑：沿著小路往下走，鳳梨跟著捲動前進 ---------- */
-  const MILESTONE_ICONS = {
-    heart:'<svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-9-9c-1.3-3 .7-6.5 4-6.5 2 0 3.6 1.2 5 3 1.4-1.8 3-3 5-3 3.3 0 5.3 3.5 4 6.5-2 4.6-9 9-9 9z"/></svg>',
-    home:'<svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>',
-    laptop:'<svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="11" rx="2"/><path d="M2 19h20"/></svg>',
-    medal:'<svg viewBox="0 0 24 24"><path d="M8 3l4 6 4-6"/><circle cx="12" cy="15" r="6"/><path d="M12 12.5l.9 1.8 2 .3-1.4 1.4.3 2-1.8-1-1.8 1 .3-2-1.4-1.4 2-.3z"/></svg>',
-    star:'<svg viewBox="0 0 24 24"><path d="M12 3l2.6 5.5 6 .8-4.4 4.2 1.1 6L12 16.6 6.7 19.5l1.1-6L3.4 9.3l6-.8z"/></svg>',
-    school:'<svg viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2.5 9 2.5 12 0v-5M22 9v6"/></svg>',
-    video:'<svg viewBox="0 0 24 24"><rect x="3" y="6" width="13" height="12" rx="2"/><path d="M16 10l5-3v10l-5-3z"/></svg>',
-    rocket:'<svg viewBox="0 0 24 24"><path d="M12 3c4 2 6 6 5 11l-3 3h-4l-3-3c-1-5 1-9 5-11z"/><circle cx="12" cy="10" r="2"/><path d="M7 14l-3 3 3 1M17 14l3 3-3 1M10 20h4"/></svg>'
-  };
-  const ms = SITE.milestones || [];
-  $('roadList').innerHTML = ms.map((m, i) => `
-    <li class="stop reveal${i === ms.length - 1 ? ' next' : ''}" style="--d:.05s">
-      <span class="node" data-c="${['yellow','coral','sky','leaf'][i % 4]}">${MILESTONE_ICONS[m.icon] || MILESTONE_ICONS.star}</span>
-      <div class="stop-card">
-        <span class="when">${esc(m.date)}</span>
-        <h3>${esc(m.title)}</h3>
-        <p>${esc(m.text)}</p>
-      </div>
-    </li>`).join('');
-  if (!ms.length) $('milestones').hidden = true;
-  const road = $('road'), roadFill = $('roadFill'), roadPine = $('roadPine');
-  function onRoad(){
-    const r = road.getBoundingClientRect();
-    const p = Math.min(1, Math.max(0, (innerHeight * .6 - r.top) / r.height));
-    roadFill.style.transform = `scaleY(${p})`;
-    roadPine.style.top = (p * 100) + '%';
-  }
-  addEventListener('scroll', onRoad, { passive: true });
-  addEventListener('resize', onRoad);
-  onRoad();
-
-  /* ---------- 教室相簿 ---------- */
-  PM.renderGallery($('gallery'), SITE.photos, { placeholders: 6, placeholderCaptions: SITE.photoPlaceholders });
-  $('galleryNote').hidden = (SITE.photos || []).some(p => p && p.src);
-
-  /* ---------- 教學筆記 ---------- */
-  const state = { tag: 'all', q: '', shown: PAGE };
-  let current = [];
-
-  function renderTabs(){
-    const all = [{ id: 'all', name: '全部', color: 'all' }, ...CATS];
-    $('tabs').innerHTML = all.map(c => `
-      <button class="tab${state.tag === c.id ? ' active' : ''}" type="button" role="tab" aria-selected="${state.tag === c.id}" data-tag="${c.id}">
-        ${dot(c.color)}${esc(c.name)}<span class="n">${countFor(c.id)}</span>
-      </button>`).join('');
-  }
-  function filtered(){
-    const q = state.q.trim().toLowerCase();
-    return articles
-      .filter(a => state.tag === 'all' || a.tags.includes(state.tag))
-      .filter(a => !q || (a.title + '\n' + a.text).toLowerCase().includes(q))
-      .sort((a, b) => b.date.localeCompare(a.date));
-  }
-  const pills = tags => tags.map(t => `<span class="pill">${dot(catById[t].color)}${esc(catById[t].name)}</span>`).join('');
-
-  function renderList(animate = true){
-    current = filtered();
-    const cat = catById[state.tag];
-    let desc = `<span><b>${cat ? esc(cat.name) : '全部筆記'}</b>${cat ? esc(cat.desc) + '・' : ''}共 ${current.length} 篇${state.q ? `，符合「${esc(state.q)}」` : ''}</span>`;
-    if (state.tag !== 'all' || state.q) desc += `<button type="button" id="clearBtn">清除篩選</button>`;
-    $('catDesc').innerHTML = desc;
-    const clear = $('clearBtn');
-    if (clear) clear.onclick = () => { state.q = ''; $('q').value = ''; setTag('all'); };
-
-    const html = () => {
-      if (!current.length) return `<div class="empty">${pineUse}<b>這裡還沒有筆記</b>換個關鍵字或主題看看吧。</div>`;
-      const shown = current.slice(0, state.shown);
-      const featured = !state.q && shown.length > 2 ? shown.shift() : null;
-      let out = '';
-      if (featured){
-        out += `<button class="featured item" type="button" data-id="${esc(featured.id)}">
-          <div><div class="k"><span class="new">最新</span><span>${fmtDate(featured.date)}</span></div><h3>${esc(featured.title)}</h3></div>
-          <p>${esc(featured.body)}</p>
-        </button>`;
-      }
-      out += shown.map((a, i) => `
-        <button class="row item" type="button" data-id="${esc(a.id)}" style="--d:${(i + (featured ? 1 : 0)) * .04}s">
-          <span class="date">${fmtDate(a.date)}</span>
-          <span class="main"><h3>${esc(a.title)}</h3><p>${esc(a.body)}</p></span>
-          <span class="tg">${pills(a.tags)}</span>
-          <span class="arr" aria-hidden="true">→</span>
-        </button>`).join('');
-      return out;
-    };
-    const list = $('list');
-    if (animate && !reduce && list.innerHTML){
-      list.classList.add('fading');
-      setTimeout(() => { list.innerHTML = html(); list.classList.remove('fading'); }, 200);
-    } else {
-      list.innerHTML = html();
-    }
-    $('moreBtn').hidden = current.length <= state.shown;
-  }
-  function setTag(tag, updateHash = true){
-    state.tag = catById[tag] ? tag : 'all';
-    state.shown = PAGE;
-    if (updateHash) history.replaceState(null, '', state.tag === 'all' ? '#notes' : '#tag=' + state.tag);
-    renderTabs();
-    renderList();
-  }
-  $('tabs').addEventListener('click', e => { const b = e.target.closest('.tab'); if (b) setTag(b.dataset.tag); });
-  let qTimer;
-  $('q').addEventListener('input', e => {
-    clearTimeout(qTimer);
-    qTimer = setTimeout(() => { state.q = e.target.value; state.shown = PAGE; renderList(); }, 180);
-  });
-  $('moreBtn').addEventListener('click', () => { state.shown += PAGE; renderList(false); });
-
-  /* ---------- 閱讀側欄 ---------- */
-  const reader = $('reader');
-  const featuredImage = Object.fromEntries((SITE.featured || []).filter(f => f.image).map(f => [f.id, f.image]));
-  const threadsUrl = ((SITE.links || []).find(l => l.id === 'threads') || {}).url || '';
-  let openId = null, readList = articles;
-  function openArticle(id){
-    const a = byId[id];
-    if (!a) return;
-    openId = id;
-    readList = current.some(x => x.id === id) ? current : articles;
-    $('rBar').dataset.c = colorOf(a);
-    const art = featuredImage[id];
-    $('rArt').hidden = !art;
-    if (art) $('rArt').src = art;
-    $('rMeta').textContent = fmtDate(a.date);
-    $('rTitle').textContent = a.title;
-    $('rText').innerHTML = esc(a.body).replace(/https?:\/\/[^\s<]+/g, u => `<a href="${u}" target="_blank" rel="noopener">${u}</a>`);
-    $('rImg').hidden = !a.images;
-    $('rImg').textContent = a.images ? `這篇原文附有 ${a.images} 張圖片，可以到 Threads 上查看。` : '';
-    $('rTags').innerHTML = a.tags.map(t => `<button type="button" data-tag="${t}">${dot(catById[t].color)}${esc(catById[t].name)}</button>`).join('');
-    $('rOrig').hidden = !(a.url || threadsUrl);
-    $('rOrig').href = a.url || threadsUrl;
-    $('rOrig').firstChild.textContent = a.url ? '在 Threads 看原文 ' : '到 Threads 看更多 ';
-    $('rShare').textContent = '複製這篇的連結';
-    const idx = readList.findIndex(x => x.id === id);
-    $('rPrev').disabled = idx <= 0;
-    $('rNext').disabled = idx < 0 || idx >= readList.length - 1;
-    $('rBody').scrollTop = 0;
-    history.replaceState(null, '', '#post=' + encodeURIComponent(id));
-    if (!reader.open){ reader.classList.remove('closing'); reader.showModal(); setPaused(true); }
-  }
-  function closeArticle(){
-    if (!reader.open) return;
-    if (reduce){ reader.close(); return; }
-    reader.classList.add('closing');
-    reader.addEventListener('animationend', function done(){
-      reader.removeEventListener('animationend', done);
-      reader.classList.remove('closing');
-      reader.close();
-    });
-  }
-  reader.addEventListener('close', () => {
-    openId = null;
-    resume();
-    history.replaceState(null, '', state.tag === 'all' ? '#notes' : '#tag=' + state.tag);
-  });
-  reader.addEventListener('cancel', e => { e.preventDefault(); closeArticle(); });
-  reader.addEventListener('click', e => { if (e.target === reader) closeArticle(); });
-  $('rClose').addEventListener('click', closeArticle);
-  const step = dir => {
-    const idx = readList.findIndex(x => x.id === openId);
-    if (readList[idx + dir]) openArticle(readList[idx + dir].id);
-  };
-  $('rPrev').addEventListener('click', () => step(-1));
-  $('rNext').addEventListener('click', () => step(1));
-  $('rTags').addEventListener('click', e => {
-    const b = e.target.closest('button');
-    if (!b) return;
-    closeArticle();
-    setTag(b.dataset.tag);
-    $('notes').scrollIntoView({ behavior: reduce ? 'auto' : 'smooth' });
-  });
-  $('rShare').addEventListener('click', async e => {
-    const url = location.href.split('#')[0] + '#post=' + encodeURIComponent(openId);
-    try { await navigator.clipboard.writeText(url); e.currentTarget.textContent = '已複製 ✓'; }
-    catch(err){ prompt('複製這個連結：', url); }
-  });
-  $('list').addEventListener('click', e => { const b = e.target.closest('[data-id]'); if (b) openArticle(b.dataset.id); });
-
-  /* ---------- 今日一題 ---------- */
-  let answer = 56;
-  function newQuestion(){
-    const r = n => Math.floor(Math.random() * n);
-    const kind = r(4);
-    let a, b, text;
-    if (kind === 0){ a = 2 + r(8); b = 2 + r(8); text = `${a} × ${b}`; answer = a * b; }
-    else if (kind === 1){ b = 2 + r(8); answer = 2 + r(8); a = answer * b; text = `${a} ÷ ${b}`; }
-    else if (kind === 2){ a = 12 + r(80); b = 8 + r(60); text = `${a} + ${b}`; answer = a + b; }
-    else { a = 40 + r(60); b = 6 + r(a - 10); text = `${a} − ${b}`; answer = a - b; }
-    $('qText').textContent = text;
-    $('qInput').value = '';
-    $('qMsg').textContent = '輸入答案後按 Enter';
-  }
-  function cheer(el){
-    el.classList.remove('happy'); void el.getBoundingClientRect(); el.classList.add('happy');
-    el.addEventListener('animationend', () => el.classList.remove('happy'), { once: true });
-  }
-  $('qForm').addEventListener('submit', e => {
-    e.preventDefault();
-    const v = $('qInput').value.trim();
-    if (!v) return;
-    if (+v === answer){
-      $('qMsg').textContent = '答對了！要不要去練習場挑戰 200 秒？';
-      cheer($('miniMascot'));
-      setTimeout(newQuestion, 1800);
-    } else {
-      $('qMsg').textContent = '差一點點，再算一次看看！';
-      const f = $('qForm');
-      f.classList.remove('shake'); void f.offsetWidth; f.classList.add('shake');
-    }
-  });
-  $('qNext').addEventListener('click', newQuestion);
-  $('heroMascot').addEventListener('click', e => cheer(e.currentTarget));
-  newQuestion();
-
-  /* ---------- 網址狀態 ---------- */
-  setPaused(userPaused);
-  paintBars();
-  const h = decodeURIComponent(location.hash.slice(1));
-  if (h.startsWith('tag=')){
-    setTag(h.slice(4), false);
-    requestAnimationFrame(() => $('notes').scrollIntoView());
-  } else {
-    setTag('all', false);
-    if (h.startsWith('post=')) openArticle(h.slice(5));
-  }
+  // 內容是程式畫出來的，畫完再對一次網址上的錨點
+  if (h0.length > 1){ const t = document.getElementById({ '#milestones': 'about', '#album': 'year2026', '#follow': 'contact', '#tools': 'find', '#daily': 'puzzle' }[h0] || h0.slice(1)); if (t) t.scrollIntoView(); }
 })();
 </script>
 </body>

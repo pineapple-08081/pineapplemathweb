@@ -63,9 +63,11 @@ window.SITE = {
     { date: "2026.02", icon: "star", title: "Threads 破 100 萬瀏覽、1000 位粉絲", text: "靠著自己一字一句打出來的文字，還有過年期間大家一起玩的幾A幾B 挑戰。" },
     { date: "2026.03.07", icon: "school", title: "第一個奧數實體班開班", text: "「我不是什麼很厲害的老師，我只是一個靠著教育愛和熱忱，在努力勇敢追夢的人而已。」" },
     { date: "2026", icon: "medal", title: "學生入選 WMI 銅獎", text: "WMI 世界數學邀請賽，學生入選銅獎。希望有一天，能帶著學生站上更大的舞台。" },
-    { date: "2026.10", icon: "video", title: "鳳梨老師陪你讀數學", text: "第一次線上段考檢討、開始上傳 YouTube 解題影片，國中數學解題群組也來到 84 人。" },
-    { date: "2026.10.29", icon: "laptop", title: "「換我當老師」上線、每日三題開跑", text: "讓孩子當小老師批改考卷的複習網站正式上線；同一天開始每天分享國一到國三的「每日三題」。" },
-    { date: "下一站", icon: "rocket", title: "11/22 奧林匹克數學團體競賽", text: "新的一屆小中組、小高組正在努力培訓，11 月 22 日（日）出賽。下一個里程碑，正在路上！" }
+    { date: "2026.10", icon: "video", title: "鳳梨老師陪你讀數學", text: "第一次線上段考檢討，開始上傳 YouTube 解題影片，國中數學討論群的人也慢慢多了起來。" },
+    { date: "2026.10.29", icon: "laptop", title: "「換我當老師」上線、每日三題開跑", text: "讓孩子當小老師批改考卷的複習網站正式上線；同一週開始每天分享國一到國三的「每日三題」。" },
+    { date: "2026.11.22", icon: "medal", title: "奧林匹克數學團體競賽：銅獎 × 2", text: "小中組、小高組一起出賽，帶回兩面銅獎。培訓的費用，捐給了羅慧夫顱顏基金會。" },
+    { date: "2026.12.11", icon: "laptop", title: "練功房一天來了 1601 個人", text: "平常一天幾十個人的「鳳梨數學練功房」，那天被老師們轉發出去，每個月的免費額度當晚就用完了。" },
+    { date: "2026.12", icon: "star", title: "國中數學討論群，265 位夥伴", text: "同一個月做了單位換算、絕對值、國中幾何的主題曲，也開始錄一集 1–2 分鐘的國中數學概念影片。" }
   ],
 
   // 首頁照片牆。把照片放進 assets/photos/，再加一行：
@@ -81,13 +83,24 @@ window.SITE = {
   photoPlaceholders: ["上課的白板", "學生的創意作品", "戶外教學", "奧數桌遊時間", "孩子們畫的鳳梨老師", "夏日盛典"],
 
   // 「帶學生征戰比賽」頁面（competitions.html）
+  // 首頁的「聯絡簿」：最近做了什麼，新的放最上面（顯示前 7 筆）
+  updates: [
+    { date: "12/31", text: "國中數學概念影片更新到第 6 集，一集 1–2 分鐘", href: "resources.html#r=concept-videos" },
+    { date: "12/25", text: "練功房「聖誕節大改版 2.0」上線", href: "articles.html#post=dbcd6882a1" },
+    { date: "12/22", text: "國三二模：第 1–4 冊重點填空，20 頁可以印", href: "resources.html#r=g9-fill" },
+    { date: "12/20", text: "三角形的三心，手寫重點與例題", href: "resources.html#r=g9-centers" },
+    { date: "12/17", text: "國中幾何主題曲：一首歌唱完幾何重點", href: "resources.html#r=song-geo" },
+    { date: "12/15", text: "國小單位換算學習單 8 篇，附解答", href: "resources.html#r=unit-sheets" },
+    { date: "11/22", text: "奧林匹克數學團體競賽，帶回兩面銅獎", href: "competitions.html" }
+  ],
+
   contest: {
     intro: "我從安親班裡找願意一起挑戰的孩子，每天回家錄影片給他們在家看，賽前再做模擬訓練。從線上培訓走到第一個奧數實體班，一步一步帶喜歡數學的孩子，走進更高的數學殿堂。",
     records: [
       { year: "2024", name: "奧林匹克數學團體競賽", medals: { bronze: 1 }, note: "第一次帶隊參賽，全程線上培訓" },
       { year: "2025", name: "奧林匹克數學團體競賽", medals: { silver: 1, bronze: 1 }, note: "只準備兩個月，團體成績進步到前三分之一" },
       { year: "2026", name: "WMI 世界數學邀請賽", medals: { bronze: 1 }, note: "學生入選銅獎" },
-      { year: "2026", name: "奧林匹克數學團體競賽", training: true, date: "2026-11-22", dateText: "11/22（日）出賽", note: "新的一屆小中組、小高組培訓中" }
+      { year: "2026", name: "奧林匹克數學團體競賽", medals: { bronze: 2 }, note: "11/22 出賽，小中組、小高組一起帶回來。培訓費用捐給羅慧夫顱顏基金會" }
     ],
     methods: [
       { title: "從安親班找願意挑戰的孩子", text: "那時還沒有學生來上奧數課，我就從安親班裡，一個一個找願意和我一起挑戰的孩子。" },
@@ -100,17 +113,17 @@ window.SITE = {
     // 比賽相簿：依年份分組。fit: "contain" 代表完整顯示不裁切（適合截圖）；size 多了 "half"（半版）和 "strip"（滿版長條）
     albums: [
       { year: "2024", title: "奧林匹克數學團體競賽", results: ["銅獎 × 1"], photos: [
-        { src: "assets/photos/contest/2024-group-chat.webp", caption: "線上培訓的群組", size: "strip", fit: "contain" },
+        { src: "assets/photos/contest/2024-group-chat.webp", caption: "線上培訓的群組", size: "strip" },
         { src: "assets/photos/contest/2024-team.webp", caption: "鳳梨小隊初登場", size: "half" },
         { src: "assets/photos/contest/2024-bronze.webp", caption: "獲得銅獎的夥伴", size: "half" }
       ] },
       { year: "2025", title: "奧林匹克數學團體競賽", results: ["銀獎 × 1", "銅獎 × 1"], photos: [
         { src: "assets/photos/contest/2025-team.webp", caption: "鳳梨小隊 2 團照", size: "half" },
-        { src: "assets/photos/contest/2025-group-chat.webp", caption: "線上培訓的群組", size: "half", fit: "contain" },
+        { src: "assets/photos/contest/2025-group-chat.webp", caption: "線上培訓的群組", size: "strip" },
         { src: "assets/photos/contest/2025-silver.webp", caption: "獲得銀獎的夥伴", size: "half" },
         { src: "assets/photos/contest/2025-bronze.webp", caption: "獲得銅獎的夥伴", size: "half" }
       ] },
-      { year: "2026", title: "WMI 世界數學邀請賽・奧林匹克數學競賽（個人賽）", results: ["WMI 銅獎 × 1", "團體賽 11/22 出賽"], photos: [
+      { year: "2026", title: "WMI 世界數學邀請賽・奧林匹克數學競賽（個人賽）", results: ["WMI 銅獎 × 1", "團體賽銅獎 × 2"], photos: [
         { src: "assets/photos/contest/2026-wmi.webp", caption: "WMI 世界數學邀請賽・比賽當天", size: "tall" },
         { src: "assets/photos/contest/2026-olympiad.webp", caption: "奧林匹克數學競賽（個人賽）・4/19 比賽當天", size: "tall" }
       ] }
@@ -121,8 +134,8 @@ window.SITE = {
   tools: [
     {
       id: "teacher-turn",
-      name: "鳳梨數學練功坊",
-      badge: "NEW",
+      name: "鳳梨數學練功房",
+      badge: "",
       subtitle: "「換我當老師」：用批改考卷來複習觀念",
       text: "每個孩子會拿到一份「已經寫好」的考卷，換他們當小老師，在沒有解答的情況下把錯的地方全部找出來。能不能改對，就知道觀念是不是真的懂了。",
       steps: ["拿到一份寫好的考卷", "當小老師，找出錯誤", "改完馬上對答案"],
@@ -156,11 +169,11 @@ window.SITE = {
   },
 
   links: [
-    { id: "threads",   label: "Threads",   handle: "@a_l_w_a_y_s_joy", note: "教學筆記每週更新", url: "https://www.threads.com/@a_l_w_a_y_s_joy" },
+    { id: "threads",   label: "Threads",   handle: "@a_l_w_a_y_s_joy", note: "每天三題，加上教室裡的事", url: "https://www.threads.com/@a_l_w_a_y_s_joy" },
     { id: "instagram", label: "Instagram", handle: "@a_l_w_a_y_s_joy", note: "教室日常與圖文",   url: "https://www.instagram.com/a_l_w_a_y_s_joy/" },
     { id: "youtube",   label: "YouTube",   handle: "國中數學解題影片", note: "段考檢討與觀念講解", url: "https://www.youtube.com/@%E9%99%B3%E6%98%93%E5%BD%A3-e1g",
       shorts: "https://www.youtube.com/@%E9%99%B3%E6%98%93%E5%BD%A3-e1g/shorts" },
-    { id: "line",      label: "LINE 社群", handle: "鳳梨國中數學討論群", note: "國中生數學解題討論", url: "https://line.me/ti/g2/4U2D296ojeHdqg2w-cSXXtIlYnEkdwMPVreRdA" },
+    { id: "line",      label: "LINE 社群", handle: "鳳梨國中數學討論群", note: "265 位夥伴一起解題", url: "https://line.me/ti/g2/4U2D296ojeHdqg2w-cSXXtIlYnEkdwMPVreRdA" },
     { id: "facebook",  label: "Facebook",  handle: "", note: "", url: "" },
     { id: "email",     label: "Email",     handle: "", note: "合作與邀約", url: "" }
   ],

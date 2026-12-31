@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>教學筆記｜鳳梨老師的數學小教室</title>
+<meta name="description" content="鳳梨老師在 Threads 上寫的教學筆記：數學觀念、動腦挑戰、帶班心法、給家長的話和教室小故事，可以依主題和關鍵字找。">
+<meta property="og:title" content="教學筆記｜鳳梨老師的數學小教室">
+<meta property="og:description" content="鳳梨老師在 Threads 上寫的教學筆記：數學觀念、動腦挑戰、帶班心法、給家長的話和教室小故事，可以依主題和關鍵字找。">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="鳳梨老師的數學小教室">
+<meta property="og:url" content="https://pineapple-08081.github.io/pineapplemathweb/articles.html">
+<meta property="og:image" content="https://pineapple-08081.github.io/pineapplemathweb/assets/featured/writing.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#FFC72C">
+<link rel="canonical" href="https://pineapple-08081.github.io/pineapplemathweb/articles.html">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Iansui&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css?v=2026.12.31-1">
+<script>try{const t=localStorage.getItem('pm-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+</head>
+<body>
+<a class="skip" href="#top">跳到主要內容</a>
+
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="logo" href="index.html"><img src="assets/photos/2026/logo-drawing.webp" width="223" height="420" alt="">鳳梨老師的數學小教室</a>
+    <div class="nav-right">
+      <nav class="menu" id="menu" aria-label="主選單">
+        <a href="resources.html">資源專區</a>
+        <a href="junior.html">國中數學</a>
+        <a href="articles.html" aria-current="page">教學筆記</a>
+        <a href="competitions.html">比賽紀錄</a>
+        <a href="index.html#about">關於我</a>
+        <a class="go" href="https://it-s-my-turn-to-be-teacher.web.app/" target="_blank" rel="noopener">鳳梨數學練功房</a>
+      </nav>
+      <button class="theme" id="themeBtn" type="button">黑板</button>
+      <button class="menu-btn" id="menuBtn" type="button" aria-label="開啟選單" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <section class="p-hero grid-bg">
+    <div class="wrap">
+      <h1>教學筆記</h1>
+      <p class="lead">我在 Threads 上寫的教學、帶班和教室裡的事，依主題整理在這裡。想到什麼就搜什麼。</p>
+    </div>
+  </section>
+  <div class="wrap art">
+    <div class="art-side">
+      <label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="q" type="search" placeholder="搜尋文章" aria-label="搜尋教學筆記"></label>
+      <div class="cats" id="cats" role="group" aria-label="文章主題"></div>
+    </div>
+    <div>
+      <p class="count" id="count" aria-live="polite" style="margin-bottom:20px"></p>
+      <div id="list"></div>
+      <div class="empty" id="empty" hidden><b>找不到這個字。</b><p>換個說法試試看，或是選「全部」再找一次。</p></div>
+      <div class="more-wrap"><button class="btn o" type="button" id="more">看更早的文章</button></div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div>
+      <p class="big">每個孩子都能學會數學，<br>只是需要對的講法。</p>
+      <nav aria-label="頁尾選單">
+        <a href="resources.html">資源專區</a><a href="junior.html">國中數學</a><a href="notes.html">列印重點筆記</a><a href="articles.html">教學筆記</a><a href="competitions.html">比賽紀錄</a><a href="practice.html">數學練習場</a><a href="https://it-s-my-turn-to-be-teacher.web.app/" target="_blank" rel="noopener">鳳梨數學練功房</a><a href="index.html#contact">找到我</a>
+      </nav>
+      <small>© <span id="year">2026</span> 鳳梨老師的數學小教室</small>
+    </div>
+    <img src="assets/photos/2026/logo-drawing.webp" width="223" height="420" alt="孩子用蠟筆畫的鳳梨老師" loading="lazy">
+  </div>
+</footer>
+
+<dialog class="reader" id="reader" aria-labelledby="rTitle">
+  <div class="dlg-bar"><span class="sp" id="rMeta"></span>
+    <button class="icon-btn" id="rPrev" type="button" aria-label="上一篇（比較新）"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button>
+    <button class="icon-btn" id="rNext" type="button" aria-label="下一篇（比較舊）"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg></button>
+    <button class="icon-btn" id="rClose" type="button" aria-label="關閉"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+  <div class="dlg-body" id="rBody" tabindex="-1">
+    <h2 id="rTitle"></h2>
+    <img class="art-img" id="rArt" alt="" hidden>
+    <div class="text" id="rText"></div>
+    <p class="img-note" id="rImg" hidden></p>
+    <div class="tags" id="rTags"></div>
+  </div>
+  <div class="dlg-foot"><a class="btn" id="rOrig" target="_blank" rel="noopener"></a><button class="text-btn" id="rShare" type="button">複製這篇的連結</button></div>
+</dialog>
+
+<script src="data/site.js?v=2026.12.31-1"></script>
+<script src="data/articles.js?v=2026.12.31-1"></script>
+<script src="assets/common.js?v=2026.12.31-1"></script>
+<script>
+(function(){
+  const SITE = window.SITE || {}, CATS = SITE.categories || [], { esc } = PM, $ = id => document.getElementById(id);
+  const catById = Object.fromEntries(CATS.map(c => [c.id, c]));
+  // 沒有標題的文章，用第一行當標題
+  const ARTS = (window.ARTICLES || []).map(a => {
+    const lines = a.text.split('\n'), i = lines.findIndex(l => l.trim());
+    return { ...a, title: a.title || lines[i] || '', body: (a.title ? a.text : lines.slice(i + 1).join('\n')).trim(), tags: (a.tags || []).filter(t => catById[t]) };
+  }).sort((a, b) => b.date.localeCompare(a.date));
+  const byId = Object.fromEntries(ARTS.map(a => [a.id, a]));
+  const PAGE = 24, st = { tag: 'all', q: '', n: PAGE };
+  let cur = [];
+  const mark = s => { const q = st.q.trim(); if (!q) return esc(s); const e = esc(q).replace(/[.*+?^${}()|[\]\\]/g, '\\$&'); return esc(s).replace(new RegExp(e, 'gi'), m => `<mark>${m}</mark>`); };
+  // 摘要：搜尋時從關鍵字附近開始
+  function excerpt(a){
+    const t = a.body.replace(/https?:\/\/\S+/g, '').replace(/[\p{Extended_Pictographic}\uFE0F\u200D\u20E3]/gu, '').replace(/\s+/g, ' '), q = st.q.trim().toLowerCase();
+    const at = q ? t.toLowerCase().indexOf(q) : -1;
+    return at > 40 ? '…' + t.slice(at - 24, at + 130) : t.slice(0, 150);
+  }
+  function render(){
+    const q = st.q.trim().toLowerCase(), hit = a => !q || (a.title + '\n' + a.text).toLowerCase().includes(q);
+    const pool = ARTS.filter(hit);
+    cur = pool.filter(a => st.tag === 'all' || a.tags.includes(st.tag));
+    $('cats').innerHTML = [{ id: 'all', name: '全部' }, ...CATS].map(c => `<button type="button" data-tag="${c.id}" aria-pressed="${st.tag === c.id}">${esc(c.name)}<span class="num">${c.id === 'all' ? pool.length : pool.filter(a => a.tags.includes(c.id)).length}</span></button>`).join('');
+    $('count').textContent = (st.tag === 'all' ? '' : catById[st.tag].desc + '。') + `共 ${cur.length} 篇` + (q ? `有「${st.q.trim()}」` : '');
+    let mon = '', html = '';
+    cur.slice(0, st.n).forEach(a => {
+      const [y, m, d] = a.date.split('-').map(Number), k = `${y} 年 ${m} 月`;
+      if (k !== mon){ html += `<h2 class="mon num">${k}</h2>`; mon = k; }
+      html += `<button class="row" type="button" data-id="${esc(a.id)}"><span class="d">${m}/${d}</span><span><b>${mark(a.title)}</b><span class="x">${mark(excerpt(a))}</span></span></button>`;
+    });
+    $('list').innerHTML = html;
+    $('empty').hidden = !!cur.length;
+    $('more').hidden = cur.length <= st.n;
+  }
+  function setTag(t){ st.tag = catById[t] ? t : 'all'; st.n = PAGE; history.replaceState(null, '', st.tag === 'all' ? location.pathname : '#tag=' + st.tag); render(); }
+  $('cats').addEventListener('click', e => { const b = e.target.closest('[data-tag]'); if (!b) return; setTag(b.dataset.tag); const n = $('cats').querySelector(`[data-tag="${st.tag}"]`); n.focus({ preventScroll: true }); const c = $('cats'); if (c.scrollWidth > c.clientWidth) c.scrollLeft = n.offsetLeft - 60; });
+  let timer; $('q').addEventListener('input', e => { clearTimeout(timer); timer = setTimeout(() => { st.q = e.target.value; st.n = PAGE; render(); }, 150); });
+  $('more').addEventListener('click', () => { const n = st.n; st.n += PAGE; render(); const r = $('list').querySelectorAll('.row')[n]; if (r) r.focus({ preventScroll: true }); });
+
+  /* ---------- 讀文章 ---------- */
+  const dlg = $('reader'), pics = Object.fromEntries((SITE.featured || []).filter(f => f.id && f.image).map(f => [f.id, f.image]));
+  const threads = ((SITE.links || []).find(l => l.id === 'threads') || {}).url || '';
+  let id = null, list = ARTS;
+  function open(x){
+    const a = byId[x]; if (!a) return;
+    id = x; list = cur.some(c => c.id === x) ? cur : ARTS;
+    const [y, m, d] = a.date.split('-').map(Number), i = list.findIndex(c => c.id === x);
+    $('rMeta').textContent = `${y} 年 ${m} 月 ${d} 日`;
+    $('rTitle').textContent = a.title;
+    $('rArt').hidden = !pics[x]; if (pics[x]) $('rArt').src = pics[x];
+    $('rText').innerHTML = esc(a.body).replace(/https?:\/\/[^\s<]+/g, u => `<a href="${u}" target="_blank" rel="noopener">${u}</a>`);
+    $('rImg').hidden = !a.images; $('rImg').textContent = a.images ? `原文附了 ${a.images} 張圖，可以到 Threads 上看。` : '';
+    $('rTags').innerHTML = a.tags.map(t => `<button class="text-btn" type="button" data-tag="${t}">${esc(catById[t].name)}</button>`).join('');
+    $('rOrig').href = a.url || threads; $('rOrig').textContent = a.url ? '在 Threads 看原文' : '到我的 Threads';
+    $('rShare').textContent = '複製這篇的連結';
+    $('rPrev').disabled = i <= 0; $('rNext').disabled = i >= list.length - 1;
+    history.replaceState(null, '', '#post=' + encodeURIComponent(x));
+    if (!dlg.open) dlg.showModal();
+    $('rBody').scrollTop = 0; $('rBody').focus({ preventScroll: true });
+  }
+  const step = n => { const a = list[list.findIndex(c => c.id === id) + n]; if (a) open(a.id); };
+  dlg.addEventListener('close', () => { history.replaceState(null, '', st.tag === 'all' ? location.pathname : '#tag=' + st.tag); const r = $('list').querySelector(`[data-id="${CSS.escape(id)}"]`); if (r) r.focus({ preventScroll: true }); });
+  dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+  dlg.addEventListener('keydown', e => { if (e.key === 'ArrowLeft') step(-1); if (e.key === 'ArrowRight') step(1); });
+  $('rClose').onclick = () => dlg.close(); $('rPrev').onclick = () => step(-1); $('rNext').onclick = () => step(1);
+  $('rTags').onclick = e => { const b = e.target.closest('[data-tag]'); if (b){ st.q = $('q').value = ''; st.tag = b.dataset.tag; dlg.close(); setTag(b.dataset.tag); scrollTo(0, 0); } };
+  $('rShare').onclick = async e => { const url = location.href, b = e.currentTarget; try { await navigator.clipboard.writeText(url); b.textContent = '已複製'; } catch(err){ prompt('複製這個連結：', url); } };
+  $('list').addEventListener('click', e => { const b = e.target.closest('[data-id]'); if (b) open(b.dataset.id); });
+  function route(){ const h = decodeURIComponent(location.hash.slice(1)); if (h.startsWith('tag=')) st.tag = catById[h.slice(4)] ? h.slice(4) : 'all'; render(); if (h.startsWith('post=')) open(h.slice(5)); }
+  route(); addEventListener('hashchange', route);
+})();
+</script>
+</body>
+</html>
