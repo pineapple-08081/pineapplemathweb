@@ -123,7 +123,9 @@ window.SITE = {
         { src: "assets/photos/contest/2025-silver.webp", caption: "獲得銀獎的夥伴", size: "half" },
         { src: "assets/photos/contest/2025-bronze.webp", caption: "獲得銅獎的夥伴", size: "half" }
       ] },
-      { year: "2026", title: "WMI 世界數學邀請賽・奧林匹克數學競賽（個人賽）", results: ["WMI 銅獎 × 1", "團體賽銅獎 × 2"], photos: [
+      { year: "2026", title: "奧林匹克數學團體競賽、WMI 世界數學邀請賽、奧林匹克個人賽", results: ["團體賽銅獎 × 2", "WMI 銅獎 × 1"], photos: [
+        { src: "assets/photos/contest/2026-team.webp", caption: "11/22 團體競賽當天的鳳梨小隊", size: "half" },
+        { src: "assets/photos/2026/t005.webp", caption: "團體競賽會場的布條", size: "strip" },
         { src: "assets/photos/contest/2026-wmi.webp", caption: "WMI 世界數學邀請賽・比賽當天", size: "tall" },
         { src: "assets/photos/contest/2026-olympiad.webp", caption: "奧林匹克數學競賽（個人賽）・4/19 比賽當天", size: "tall" }
       ] }
