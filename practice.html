@@ -882,10 +882,11 @@
   function submitAnswer(){
     if(!state.active) return;
     const q = state.current;
-    if(!q) return;
+    if(!q || q.answered) return; // 等下一題的時候再按一次，不重複計分
     const val = answerInput.value;
     if(val.trim()==='') { answerInput.focus(); return; }
     const ok = q.check(val);
+    q.answered = true;
     state.total++;
     if(ok){
       state.correct++; state.score += 2;
@@ -899,7 +900,7 @@
       flashStamp(false);
     }
     updateStats();
-    setTimeout(()=>{ if(state.active) nextQuestion(); }, ok?500:1300);
+    setTimeout(()=>{ if(state.active && state.current===q) nextQuestion(); }, ok?500:1300);
   }
 
   function flashStamp(ok){

@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Iansui&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css?v=2027.01.01-1">
+<link rel="stylesheet" href="assets/site.css?v=2027.01.01-2">
 <script>try{const t=localStorage.getItem('pm-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 </head>
 <body>
@@ -193,10 +193,10 @@
   </div>
 </footer>
 
-<script src="data/site.js?v=2027.01.01-1"></script>
-<script src="data/resources.js?v=2027.01.01-1"></script>
-<script src="data/yearbook.js?v=2027.01.01-1"></script>
-<script src="assets/common.js?v=2027.01.01-1"></script>
+<script src="data/site.js?v=2027.01.01-2"></script>
+<script src="data/resources.js?v=2027.01.01-2"></script>
+<script src="data/yearbook.js?v=2027.01.01-2"></script>
+<script src="assets/common.js?v=2027.01.01-2"></script>
 <script>
 (function(){
   /* 舊網址：文章和主題搬到 articles.html 了 */
@@ -259,6 +259,7 @@
       : `<a href="resources.html?${p}">${types.length === 1 && list.length > 3 ? `這一類還有 ${list.length - 3} 個，全部打開看` : '到資源專區看更多'}</a>`;
   }
   $('fWho').addEventListener('change', find); $('fWant').addEventListener('change', find); find();
+  addEventListener('pageshow', find); // 按「上一頁」回來時，瀏覽器會記得選單，清單要跟著更新
 
   /* ---------- 聯絡簿 ---------- */
   $('updates').innerHTML = (SITE.updates || []).slice(0, 7).map(u => `<tr><td>${esc(u.date)}</td><td><a href="${esc(u.href)}"${ext(u.href)}>${esc(u.text)}</a></td><td aria-label="已完成">✓</td></tr>`).join('');
@@ -413,7 +414,7 @@
   const right = m => `<div class="pg r"><div class="shots-g" data-n="${m.photos.length}">${m.photos.map(([k, c], i) => `<button type="button" data-i="${i}" aria-label="放大：${esc(c)}"><img src="${src(k)}" alt="${esc(c)}" loading="lazy"></button>`).join('')}</div></div>`;
   $('ybTabs').innerHTML = M.map((m, i) => `<button type="button" role="tab" data-i="${i}">${m.m} 月</button>`).join('');
   const yt = [...$('ybTabs').children];
-  let at = -1, busy = false;
+  let at = -1, settle = null, timer = 0;
   function paintYb(){
     yt.forEach((t, i) => { t.setAttribute('aria-selected', i === at); t.tabIndex = i === at ? 0 : -1; });
     const box = $('ybTabs'), t = yt[at];
@@ -422,23 +423,25 @@
     $('ybPrev').disabled = at === 0; $('ybNext').disabled = at === M.length - 1;
   }
   function turn(i){
-    if (busy || i === at || !M[i]) return;
+    if (i === at || !M[i]) return;
+    // 上一頁還沒翻完就又點了：先把它翻完，計時器也要取消，不然舊的月份會蓋回來
+    if (settle) settle();
     const from = M[at], to = M[i], fwd = i > at;
-    const settle = () => { spread.innerHTML = left(to) + right(to); busy = false; };
+    const done = () => { clearTimeout(timer); settle = null; spread.innerHTML = left(to) + right(to); };
     const animate = from && !reduce && innerWidth > 800;
     at = i; paintYb();
-    if (!animate) return settle();
-    busy = true;
+    if (!animate) return done();
+    settle = done;
     // 往後翻：右頁掀起來蓋到左邊；往前翻則相反
     const [a, b] = fwd ? [from, to] : [to, from];
     spread.innerHTML = left(a) + right(b) + `<div class="leaf ${fwd ? 'next' : 'prev'}" aria-hidden="true">${right(a)}${left(b)}</div>`;
-    spread.querySelector('.leaf').addEventListener('animationend', settle, { once: true });
-    setTimeout(() => busy && settle(), 1200);
+    spread.querySelector('.leaf').addEventListener('animationend', () => { if (settle === done) done(); }, { once: true });
+    timer = setTimeout(done, 1200);
   }
   $('ybTabs').addEventListener('click', e => { const b = e.target.closest('[data-i]'); if (b) turn(+b.dataset.i); });
   $('ybTabs').addEventListener('keydown', arrows(yt, t => turn(+t.dataset.i)));
   $('ybPrev').onclick = () => turn(at - 1); $('ybNext').onclick = () => turn(at + 1);
-  spread.addEventListener('click', e => { const b = e.target.closest('[data-i]'); if (b && !busy) PM.openLightbox(M[at].photos.map(([k, c]) => ({ src: src(k), caption: c })), +b.dataset.i); });
+  spread.addEventListener('click', e => { const b = e.target.closest('[data-i]'); if (b && !settle) PM.openLightbox(M[at].photos.map(([k, c]) => ({ src: src(k), caption: c })), +b.dataset.i); });
   let tx = null;
   spread.addEventListener('touchstart', e => { tx = [e.touches[0].clientX, e.touches[0].clientY]; }, { passive: true });
   spread.addEventListener('touchend', e => { if (!tx) return; const dx = e.changedTouches[0].clientX - tx[0], dy = e.changedTouches[0].clientY - tx[1]; tx = null; if (Math.abs(dx) > 60 && Math.abs(dx) > Math.abs(dy) * 1.8) turn(at + (dx < 0 ? 1 : -1)); });

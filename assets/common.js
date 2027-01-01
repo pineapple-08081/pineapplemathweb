@@ -51,7 +51,8 @@
   function show(i){
     lbIdx = (i + lbList.length) % lbList.length;
     const p = lbList[lbIdx], img = lb.querySelector('img');
-    img.src = p.src; img.alt = p.alt || p.caption || '';
+    img.removeAttribute('src'); img.src = p.src; // 先清掉舊圖，說明和照片才不會對不上
+    img.alt = p.alt || p.caption || '';
     lb.querySelector('figcaption').textContent = p.caption || '';
     lb.querySelector('.lb-prev').hidden = lb.querySelector('.lb-next').hidden = lbList.length < 2;
   }
