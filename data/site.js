@@ -109,7 +109,7 @@ window.SITE = {
       { title: "桌遊與動手操作", text: "數學更著重在體驗。奧數課裡有桌遊和操作，孩子自己做出來的那一刻，才是學習的開始。" }
     ],
     // 培訓日記：對應 data/articles.js 的文章 id，會連到首頁的文章閱讀頁
-    diary: ["d2c0cffaf9", "e4f76ac887", "7eeb880bd7", "895f37191a", "e9e09a562d", "90105e8232", "459205d730"],
+    diary: ["0706ddbfb1", "d2c0cffaf9", "e4f76ac887", "7eeb880bd7", "895f37191a", "e9e09a562d", "90105e8232", "459205d730"],
     // 比賽相簿：依年份分組。fit: "contain" 代表完整顯示不裁切（適合截圖）；size 多了 "half"（半版）和 "strip"（滿版長條）
     albums: [
       { year: "2024", title: "奧林匹克數學團體競賽", results: ["銅獎 × 1"], photos: [
