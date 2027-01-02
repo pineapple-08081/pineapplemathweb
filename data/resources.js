@@ -154,7 +154,7 @@ window.RESOURCES = [
   { id: "exam-review", type: "video", title: "第一次段考檢討：完整錄影", level: "國一～國三", grades: ["國一", "國二", "國三"], subject: "數學", date: "2026-10-11",
     desc: "線上檢討的錄影，用學校的考古題，一題一題講。",
     links: [{ label: "國一", url: "https://youtu.be/AcdI10qYRx8", kind: "YouTube" }, { label: "國二", url: "https://youtu.be/_Nhrn_a8Uzo", kind: "YouTube" }, { label: "國三", url: "https://youtu.be/PicVrUTzNao", kind: "YouTube" }], post: "71920299f9" },
-  { id: "g7-help", type: "video", title: "國一學生常問的題目", level: "國一", grades: ["國一"], subject: "數學", date: "2026-10-04",
+  { id: "g7-help", type: "video", title: "國一學生常問的題目", level: "國一", grades: ["國一"], subject: "數學", date: "2026-10-05",
     desc: "群組裡學生丟來的題目，都是大家比較容易卡住的題型。",
     links: [{ label: "播放清單", url: "https://youtube.com/playlist?list=PLWa-aJzHnp4g", kind: "YouTube" }], post: "1cbc5e7071" },
   { id: "g7-abs", type: "video", title: "絕對值與數線上的距離", level: "國一", grades: ["國一"], subject: "數學", date: "2026-09-22",
