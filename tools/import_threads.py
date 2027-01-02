@@ -34,7 +34,7 @@ import json
 import re
 import sys
 import zipfile
-from datetime import datetime
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -81,8 +81,12 @@ def make_id(text):
     return hashlib.md5(text.strip().encode("utf-8")).hexdigest()[:10]
 
 
+TAIPEI = timezone(timedelta(hours=8))
+
+
 def to_date(ts):
-    return datetime.fromtimestamp(ts).strftime("%Y-%m-%d")
+    """一律用台灣時間，不然凌晨發的文章會少一天。"""
+    return datetime.fromtimestamp(ts, TAIPEI).strftime("%Y-%m-%d")
 
 
 def parse_threads_export(data, username):
